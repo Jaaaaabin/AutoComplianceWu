@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<role>
+  <description>&lt;html&gt;
+  &lt;head&gt;
+    
+  &lt;/head&gt;
+  &lt;body&gt;
+    Use this role for SolibriAutorun.&lt;br&gt;Rulesets: &lt;b&gt;ADA and ABA 
+    Accessibility [Included]&lt;/b&gt;: add more rulesets via &amp;lt;openruleset file&amp;gt;&lt;br&gt;Classifications 
+    [Empty]: to add via &amp;lt;openclassification file&amp;gt; Information Takeoff 
+    Definitions [Empty]: to addd via &amp;lt;openito file&amp;gt;
+  &lt;/body&gt;
+&lt;/html&gt;</description>
+  <root>WuEarlyChecks</root>
+  <rulesets>
+    <resource provider="ADA and ABA" Pin="true">/Ruleset/ADA and ABA Accessibility July 23 2004.cset</resource>
+  </rulesets>
+  <classifications />
+  <itos />
+</role>

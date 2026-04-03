@@ -1,0 +1,946 @@
+=== Execution started at 2026-03-27 13:58:40.036445 ===
+[entry] Logging to: H:\dev\CCDesignSupport\res\engines_combo\combination\execution_log_20260327_135840.txt
+
+============================================================
+Project Configuration Settings:
+============================================================
+PROJECT_NAME                  : combination
+RULESET_GROUP_LABEL           : 7
+------------------------------------------------------------
+SAMPLING_MODE                 : 1
+------------------------------------------------------------
+COUNT_SIZE_BATCH              : 1
+COUNT_SIZE_REACT              : 1
+------------------------------------------------------------
+COUNT_ACCEPT_MIN              : 5
+------------------------------------------------------------
+COUNT_REVISION_ROUNDS         : 4
+------------------------------------------------------------
+IF_RUN_BUILD_RESOLUTION       : False
+IF_RUN_INI_REVIT_SOLIBRI_SET  : False
+IF_RUN_INI_EXTRACT            : True
+------------------------------------------------------------
+LLM_MODEL                     : gpt-4o-mini
+------------------------------------------------------------
+USE_EXISTING_RVT_RES          : True
+USE_EXISTING_ACC_RES          : True
+USE_EXISTING_LLM_RES          : False
+------------------------------------------------------------
+ENABLE_CLAUSE_PRIORITIZATION  : True
+------------------------------------------------------------
+ABLATE_PLANNING               : False
+ABLATE_REACT                  : False
+============================================================
+
+LLM model setting: [91mOPENAI_MODEL="gpt-4o-mini"[0m
+
+================================================================================
+[main] COMBO MODE: SINGLE DESIGN REVISION ROUND
+================================================================================
+[96m[TIMING] Starting: Combo Design Revision[0m
+[revision] Starting batch authoring...
+[94m[Authoring][91m Found 100 operations [0m in H:\dev\CCDesignSupport\data_from_checks_combo\operations\test.json
+[94m================================================================================[0m
+[94m-- STEP in authoring_call.py[0m
+[94m================================================================================[0m
+[Authoring] Path validation completed.
+[Authoring] Starting model duplication and list update...
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_0a99ac008ac5.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_0dc467197683.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_0e7a198bd426.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_100053c3a475.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_107cdd35ebd8.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_121e52b40ea3.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_145f63ff3c0a.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_16f5e4e14836.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_17f3ccdb2734.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_18bf60474760.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_19862f483d32.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_2062bdbf1382.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_22e64f18de45.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_23474ac61fd6.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_2427fdb6f873.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_248bbea94f06.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_290b1d684c32.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_2d7e57b18c3a.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_2e0f168475d3.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_32e4f2edfc6d.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_343a4001066c.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3608802e7c80.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_362603f145d0.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3904ae07bc68.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3b079f50a91a.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3d508167e9e0.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3eac18a8d689.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3ec307ef45d1.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_3efcfc45fd46.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_51b5a5f97b11.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_558a3d30efda.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_5842119b0ec3.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_585b879659a4.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_5b0a8c8e0ff9.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_5d65f73ee74e.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_5d70343cfe12.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_5f0db6a8cf02.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_63afc2fae598.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_6bbe609d676a.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_7093cd3692cd.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_717a144aad95.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_7207b053e845.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_735bc346a558.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_7387e90a0a02.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_761a45d58b08.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_77f44820b5ff.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_7e71aa47bb2b.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_7f7c9fa2066f.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_81390683b090.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8273af1cd93f.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_82a7b2fe919d.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_84248d746028.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_86864ae44e99.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8910308a390c.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8986dd5c6975.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8c464de34f31.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8d141a485cb3.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8e1696fa3d1b.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8e8a5bc106af.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_8eb44b213eaf.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_91dd52471a4c.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_934351662886.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_973cc39a7270.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_98d7bc9975e4.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_9a91123917d2.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_9c82d4bb0abc.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_9d3e97392e85.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_9f1f41d50c3b.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_a3d2504d7b92.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_a3d9c4189639.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_a4b01eee1e3e.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_a79be9a823b9.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_a8b57721e3b1.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_aba2b23792ce.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_ade43007b3e3.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_aeee9d0aab6d.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_af50f0b22984.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_b11ec97d3ae2.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_b33b81f31a81.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_b4df42d5fded.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_b94c4bc2bd13.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_bb26f872177f.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_bbdf5ca31b49.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_be91cfcdcc3a.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_cbfc4d1aafef.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_cfbd0c880099.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_d2208d15327e.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_d4176a144fd9.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_d6287df32692.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_de61c00aabc2.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_e04830314d8e.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_e5c3762ada72.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_f05e851914ae.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_f5dbd5ec6f75.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_f6a1a7fc9495.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_f760b054a684.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_f7bfe4b8830e.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_fd2ec15172c1.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_fde962af4af5.rvt
+Skipped (already exists): H:\dev\CCDesignSupport\data\authoring_combo\opset_ff8d5cfa9ee0.rvt
+Found 100 existing IFC models in H:\dev\CCDesignSupport\data_from_checks_combo\models
+Authoring model list updated: H:\dev\CCDesignSupport\AuthoringInterface\config\authoring_model_list_combo.txt
+[Authoring] Model duplication and list update completed.
+[94m[Authoring][0m Starting batch processing...
+None
+[Authoring] Batch processing completed.
+[revision] Starting batch checking...[91m 100 models [0m in total.
+
+============ Use the existing [33mACC[0m results for: opset_0a99ac008ac5.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_0dc467197683.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_0e7a198bd426.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_100053c3a475.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_107cdd35ebd8.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_121e52b40ea3.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_145f63ff3c0a.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_16f5e4e14836.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_17f3ccdb2734.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_18bf60474760.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_19862f483d32.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_2062bdbf1382.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_22e64f18de45.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_23474ac61fd6.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_2427fdb6f873.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_248bbea94f06.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_290b1d684c32.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_2d7e57b18c3a.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_2e0f168475d3.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_32e4f2edfc6d.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_343a4001066c.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3608802e7c80.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_362603f145d0.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3904ae07bc68.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3b079f50a91a.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3d508167e9e0.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3eac18a8d689.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3ec307ef45d1.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_3efcfc45fd46.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_51b5a5f97b11.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_558a3d30efda.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_5842119b0ec3.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_585b879659a4.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_5b0a8c8e0ff9.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_5d65f73ee74e.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_5d70343cfe12.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_5f0db6a8cf02.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_63afc2fae598.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_6bbe609d676a.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_7093cd3692cd.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_717a144aad95.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_7207b053e845.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_735bc346a558.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_7387e90a0a02.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_761a45d58b08.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_77f44820b5ff.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_7e71aa47bb2b.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_7f7c9fa2066f.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_81390683b090.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8273af1cd93f.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_82a7b2fe919d.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_84248d746028.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_86864ae44e99.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8910308a390c.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8986dd5c6975.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8c464de34f31.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8d141a485cb3.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8e1696fa3d1b.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8e8a5bc106af.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_8eb44b213eaf.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_91dd52471a4c.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_934351662886.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_973cc39a7270.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_98d7bc9975e4.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_9a91123917d2.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_9c82d4bb0abc.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_9d3e97392e85.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_9f1f41d50c3b.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_a3d2504d7b92.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_a3d9c4189639.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_a4b01eee1e3e.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_a79be9a823b9.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_a8b57721e3b1.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_aba2b23792ce.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_ade43007b3e3.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_aeee9d0aab6d.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_af50f0b22984.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_b11ec97d3ae2.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_b33b81f31a81.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_b4df42d5fded.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_b94c4bc2bd13.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_bb26f872177f.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_bbdf5ca31b49.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_be91cfcdcc3a.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_cbfc4d1aafef.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_cfbd0c880099.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_d2208d15327e.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_d4176a144fd9.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_d6287df32692.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_de61c00aabc2.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_e04830314d8e.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_e5c3762ada72.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_f05e851914ae.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_f5dbd5ec6f75.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_f6a1a7fc9495.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_f760b054a684.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_f7bfe4b8830e.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_fd2ec15172c1.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_fde962af4af5.ifc ============
+
+============ Use the existing [33mACC[0m results for: opset_ff8d5cfa9ee0.ifc ============
+[revision] Starting batch extracting...[91m 100 models [0m in total.
+[94m================================================================================[0m
+[94m-- STEP in extract_check.py[0m
+[94m================================================================================[0m
+[1m[94m [Extraction Prompt] [0m Issues being processed [1m[91m [0m.
+[94m[Extraction][91m Counting:  100 models [0m found to be processed
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_0a99ac008ac5[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.71s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.09it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_0dc467197683\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_0dc467197683 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.67s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.35it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.07it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_0e7a198bd426\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_0e7a198bd426 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.60s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.60s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_100053c3a475\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_100053c3a475 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.19s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.49it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.22it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_107cdd35ebd8\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_107cdd35ebd8 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.68s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.35s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_121e52b40ea3\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_121e52b40ea3 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_145f63ff3c0a[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.56s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.56s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_16f5e4e14836\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_16f5e4e14836 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.79s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.79s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_17f3ccdb2734\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_17f3ccdb2734 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.28s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.28s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_18bf60474760\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_18bf60474760 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.74s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.20s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.43s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_19862f483d32\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_19862f483d32 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_2062bdbf1382\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_2062bdbf1382 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/5 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  20%|[34m###################2                                                                            [0m| 1/5 [00:02<00:09,  2.28s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 5/5 [00:04<00:00,  1.28it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 5/5 [00:04<00:00,  1.14it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_22e64f18de45\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_22e64f18de45 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.01s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.42it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.19it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_23474ac61fd6\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_23474ac61fd6 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.73s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.74s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_2427fdb6f873\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_2427fdb6f873 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.57s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.57s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_248bbea94f06\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_248bbea94f06 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.65s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.70s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.84s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_290b1d684c32\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_290b1d684c32 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.48s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.48s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_2d7e57b18c3a\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_2d7e57b18c3a ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.95s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.95s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_2e0f168475d3\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_2e0f168475d3 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_32e4f2edfc6d[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.48s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.48s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_343a4001066c\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_343a4001066c ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_3608802e7c80[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.14s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.14s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_362603f145d0\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_362603f145d0 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.09s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.66it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.33it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_3904ae07bc68\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_3904ae07bc68 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_3b079f50a91a[0m. Skipping LLM extraction.
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_3d508167e9e0[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/4 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  25%|[34m########################                                                                        [0m| 1/4 [00:02<00:06,  2.32s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 4/4 [00:02<00:00,  1.67it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 4/4 [00:02<00:00,  1.37it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_3eac18a8d689\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_3eac18a8d689 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.27s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.27s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_3ec307ef45d1\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_3ec307ef45d1 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_3efcfc45fd46[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.86s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.86s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_51b5a5f97b11\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_51b5a5f97b11 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.29s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.29s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_558a3d30efda\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_558a3d30efda ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.92s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.93s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_5842119b0ec3\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_5842119b0ec3 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.22s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.23s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_585b879659a4\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_585b879659a4 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_5b0a8c8e0ff9[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.47s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.47s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_5d65f73ee74e\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_5d65f73ee74e ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_5d70343cfe12\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_5d70343cfe12 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.44s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.73s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.84s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_5f0db6a8cf02\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_5f0db6a8cf02 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/4 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  25%|[34m########################                                                                        [0m| 1/4 [00:02<00:07,  2.61s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 4/4 [00:02<00:00,  1.48it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_63afc2fae598\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_63afc2fae598 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_6bbe609d676a[0m. Skipping LLM extraction.
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_7093cd3692cd[0m. Skipping LLM extraction.
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_717a144aad95[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.55s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.55s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_7207b053e845\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_7207b053e845 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_735bc346a558[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.50s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.16it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_7387e90a0a02\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_7387e90a0a02 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.65s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.65s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_761a45d58b08\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_761a45d58b08 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.41s/it][0mAnalyzing with gpt-4o-mini:  67%|[34m################################################################                                [0m| 2/3 [00:02<00:01,  1.24s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.04it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_77f44820b5ff\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_77f44820b5ff ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_7e71aa47bb2b[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.69s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.29s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.50s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_7f7c9fa2066f\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_7f7c9fa2066f ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.42s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.42s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_81390683b090\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_81390683b090 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_8273af1cd93f[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.58s/it][0mAnalyzing with gpt-4o-mini:  67%|[34m################################################################                                [0m| 2/3 [00:02<00:01,  1.26s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.00it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_82a7b2fe919d\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_82a7b2fe919d ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/4 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  25%|[34m########################                                                                        [0m| 1/4 [00:02<00:07,  2.53s/it][0mAnalyzing with gpt-4o-mini:  75%|[34m########################################################################                        [0m| 3/4 [00:02<00:00,  1.26it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 4/4 [00:02<00:00,  1.37it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_84248d746028\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_84248d746028 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.40s/it][0mAnalyzing with gpt-4o-mini:  67%|[34m################################################################                                [0m| 2/3 [00:02<00:01,  1.22s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.04it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_86864ae44e99\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_86864ae44e99 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.52s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.31s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8910308a390c\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8910308a390c ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.65s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.66s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8986dd5c6975\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8986dd5c6975 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.76s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.41s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.61s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8c464de34f31\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8c464de34f31 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:04,  2.04s/it][0mAnalyzing with gpt-4o-mini:  67%|[34m################################################################                                [0m| 2/3 [00:02<00:01,  1.16s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:03<00:00,  1.13it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:03<00:00,  1.05s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8d141a485cb3\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8d141a485cb3 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.34s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.34s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8e1696fa3d1b\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8e1696fa3d1b ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.78s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.78s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_8e8a5bc106af\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_8e8a5bc106af ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_8eb44b213eaf[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.08s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.08s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_91dd52471a4c\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_91dd52471a4c ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.60s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.12it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_934351662886\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_934351662886 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_973cc39a7270[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.02s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.02s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_98d7bc9975e4\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_98d7bc9975e4 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_9a91123917d2[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.07s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.07s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_9c82d4bb0abc\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_9c82d4bb0abc ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_9d3e97392e85[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:04<00:00,  4.12s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:04<00:00,  4.12s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_9f1f41d50c3b\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_9f1f41d50c3b ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_a3d2504d7b92[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.56s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.56s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_a3d9c4189639\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_a3d9c4189639 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.78s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.78s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_a4b01eee1e3e\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_a4b01eee1e3e ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.62s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.25it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.02it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_a79be9a823b9\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_a79be9a823b9 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.26s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.49s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.61s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_a8b57721e3b1\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_a8b57721e3b1 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.18s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.18s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_aba2b23792ce\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_aba2b23792ce ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_ade43007b3e3[0m. Skipping LLM extraction.
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_aeee9d0aab6d[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.66s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.66s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_af50f0b22984\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_af50f0b22984 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.44s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.44s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_b11ec97d3ae2\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_b11ec97d3ae2 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.79s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.04it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_b33b81f31a81\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_b33b81f31a81 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_b4df42d5fded[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.24s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.03s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:02<00:00,  1.21s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_b94c4bc2bd13\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_b94c4bc2bd13 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/2 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  50%|[34m################################################                                                [0m| 1/2 [00:02<00:02,  2.44s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.54s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 2/2 [00:03<00:00,  1.67s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_bb26f872177f\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_bb26f872177f ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.55s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.18it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_bbdf5ca31b49\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_bbdf5ca31b49 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.51s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.51s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_be91cfcdcc3a\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_be91cfcdcc3a ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.65s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.10it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_cbfc4d1aafef\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_cbfc4d1aafef ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.20s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.20s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_cfbd0c880099\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_cfbd0c880099 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.84s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.84s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_d2208d15327e\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_d2208d15327e ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_d4176a144fd9[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.42s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.42s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_d6287df32692\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_d6287df32692 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.60s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.60s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_de61c00aabc2\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_de61c00aabc2 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.69s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.69s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_e04830314d8e\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_e04830314d8e ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.70s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.70s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_e5c3762ada72\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_e5c3762ada72 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.00s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:03<00:00,  3.00s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_f05e851914ae\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_f05e851914ae ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_f5dbd5ec6f75[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.57s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.57s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_f6a1a7fc9495\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_f6a1a7fc9495 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.63s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.64s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_f760b054a684\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_f760b054a684 ============
+No BCF topics found (topic_summary['description'] is missing or invalid).
+[94m[Extraction Prompt][0m No issues found for [33mopset_f7bfe4b8830e[0m. Skipping LLM extraction.
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.35s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_fd2ec15172c1\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_fd2ec15172c1 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/3 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini:  33%|[34m################################                                                                [0m| 1/3 [00:02<00:05,  2.67s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 3/3 [00:02<00:00,  1.09it/s][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_fde962af4af5\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_fde962af4af5 ============
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : started ...
+Analyzing with gpt-4o-mini:   0%|[34m                                                                                                        [0m| 0/1 [00:00<?, ?it/s][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.84s/it][0mAnalyzing with gpt-4o-mini: 100%|[34m################################################################################################[0m| 1/1 [00:02<00:00,  2.84s/it][0m
+[1m[94m [Extraction Prompt - gpt-4o-mini] [0m : finished ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : started ...
+[1m[92m [Post-Processing - gpt-4o-mini] [0m : finished and saved to H:\dev\CCDesignSupport\data_from_checks_combo\res\issues\opset_ff8d5cfa9ee0\issues_final_gpt-4o-mini.json
+
+============ The solibri ruleset [33m7[0m is applied when extracting the ACC results for: opset_ff8d5cfa9ee0 ============
+[1m[92m Checking results have been extracted for all models.[0m
+[92m[TIMING] Completed: Combo Design Revision - Duration: 4m 43.5s[0m
+
+[main] Combo revision completed. Processed 100 models.
+
+================================================================================
+[main] COMBO REVISION COMPLETED SUCCESSFULLY!
+================================================================================
+No tasks timed yet.
+=== Execution finished at 2026-03-27 14:03:23.658959 ===
+=== Total execution time: 4m 43.6s ===

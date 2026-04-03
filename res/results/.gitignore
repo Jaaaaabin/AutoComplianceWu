@@ -1,0 +1,6 @@
+# Ignore ?
+*.csv
+*.json
+
+# Except this file
+!.gitignore

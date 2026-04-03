@@ -1,0 +1,260 @@
+{
+  "WALL": {
+    "CREATE": {
+      "targets": ["SPACE", "WALL"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_wall_create": [-1.2, -0.9, -0.6, -0.3, 0.3, 0.6, 0.9, 1.2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "MODIFY": {
+      "targets": ["SPACE", "WALL"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_wall_modify": [-1.2, -0.9, -0.6, -0.3, 0.3, 0.6, 0.9, 1.2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "STAIR": {
+    "CREATE": {
+      "targets": ["SPACE", "WALL", "STAIR"],
+      "params": {
+        "ref_stair_id": "STAIR",
+        "ref_org_room_id": "SPACE",
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_stair_create": [1]
+      },
+      "hierarchy": ["BuildingStorey", "Space"]
+    },
+    "MODIFY": {
+      "targets": ["SPACE", "WALL", "STAIR"],
+      "params": {
+        "ref_stair_id": "STAIR",
+        "ref_org_room_id": "SPACE",
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_stair_modify": [1]
+      },
+      "hierarchy": ["BuildingStorey", "Space"]
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "DOOR": {
+    "CREATE": {
+      "targets": ["SPACE", "WALL", "DOOR"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "ref_door_id": "DOOR",
+        "params_door_create": [0, 1, 2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "MODIFY": {
+      "targets": ["SPACE", "WALL", "DOOR"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "ref_door_id": "DOOR",
+        "params_door_modify": [0, 1, 2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "WINDOW": {
+    "CREATE": {
+      "targets": ["SPACE", "WALL", "WINDOW"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "ref_window_id": "WINDOW",
+        "params_window_create": [0, 1, 2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "MODIFY": {
+      "targets": ["SPACE", "WALL", "WINDOW"],
+      "params": {
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "ref_window_id": "WINDOW",
+        "params_window_modify": [0, 1, 2]
+      },
+      "hierarchy": ["Element", "Space"]
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "RAMP": {
+    "CREATE": {
+      "targets": ["SPACE", "WALL", "RAMP"],
+      "params": {
+        "ref_ramp_id": "RAMP",
+        "ref_org_room_id": "SPACE",
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_ramp_create": [0, 2]
+      },
+      "hierarchy": ["Space"]
+    },
+    "MODIFY": {
+      "targets": ["SPACE", "WALL", "RAMP"],
+      "params": {
+        "ref_ramp_id": "RAMP",
+        "ref_org_room_id": "SPACE",
+        "ref_room_id": "SPACE",
+        "ref_wall_id": "WALL",
+        "params_ramp_modify": [0, 2]
+      },
+      "hierarchy": ["Space"]
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+  
+  "COLUMN": {
+    "CREATE": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "MODIFY": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "SLAB": {
+    "CREATE": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "MODIFY": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "ROOF": {
+    "CREATE": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "MODIFY": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  },
+
+  "SPACE": {
+    "CREATE": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "MODIFY": {
+      "targets": ["SPACE"],
+      "params": null,
+      "hierarchy": null
+    },
+    "SWAP": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    },
+    "DELETE": {
+      "targets": ["Element"],
+      "params": null,
+      "hierarchy": null
+    }
+  }
+}

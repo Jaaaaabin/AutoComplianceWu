@@ -1,0 +1,32 @@
+{
+  "Building": {
+    "rank": 1,
+    "level_id": false,
+    "description": "Building-wide selection"
+  },
+  "BuildingStorey": {
+    "rank": 2,
+    "level_id": true,
+    "description": "Level-specific building storey selection"
+  },
+  "Space": {
+    "rank": 3,
+    "level_id": false,
+    "description": "Space selection within level"
+  },
+  "Element": {
+    "rank": 4,
+    "level_id": false,
+    "description": "Element selection within level"
+  },
+  "Element Family Type": {
+    "rank": 5,
+    "level_id": false,
+    "description": "Element family type selection"
+  },
+  "Element Property": {
+    "rank": 6,
+    "level_id": false,
+    "description": "Element property selection"
+  }
+}

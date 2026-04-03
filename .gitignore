@@ -1,0 +1,64 @@
+**/.DS_Store
+
+# test results.
+res/engines
+res/solutions
+data_from_checks/design/0000
+data_from_checks/operations
+
+# Ignore specific temporary IFC models
+archive*.ifc
+
+# Ignore intermediate results
+res/res_revit/int/*.json
+tempo*.*
+archive*.*
+
+# Ignore compiled Python files
+__pycache__/
+*.py[cod]
+test*.py
+
+# Ignore the api keys
+key.env
+
+# Ignore virtual environments and prompt toolkit settings
+.venv/
+venv/
+
+# Ignore the LLMs' output record files
+gpt*.json
+deepseek*.json
+
+# Ignore build and distribution directories
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Ignore all archive and temporary folders
+archive*/
+temp*/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*log*.txt
+
+# Ignore IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore testing and coverage reports
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+
+# Ignore cache files
+*.cache
+.mypy_cache/

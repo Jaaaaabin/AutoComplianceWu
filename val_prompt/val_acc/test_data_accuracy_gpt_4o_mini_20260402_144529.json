@@ -1,0 +1,2126 @@
+{
+  "overall": {
+    "regulation_clause": {
+      "match": 1099,
+      "total": 1100,
+      "accuracy": 0.9990909090909091
+    },
+    "core_component_type_number": {
+      "match": 1081,
+      "total": 1100,
+      "accuracy": 0.9827272727272728
+    },
+    "checking_variable_name": {
+      "match": 1062,
+      "total": 1100,
+      "accuracy": 0.9654545454545455
+    },
+    "checking_variable_unit": {
+      "match": 1065,
+      "total": 1100,
+      "accuracy": 0.9681818181818181
+    },
+    "required_variable_value": {
+      "match": 1054,
+      "total": 1100,
+      "accuracy": 0.9581818181818181
+    },
+    "actual_variable_value": {
+      "match": 1026,
+      "total": 1100,
+      "accuracy": 0.9327272727272727
+    }
+  },
+  "per_entry": {
+    "1": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "3.10",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "gap",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "mm",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "100.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "159.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "2": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "CMR20",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "53.82",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "51.96",
+        "matches": 13,
+        "total": 20,
+        "accuracy": 0.65
+      }
+    },
+    "3": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.3",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "NumberOfRiser",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "24.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "25.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "4": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "2.11",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "window_area_ratio",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "10.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "6.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "5": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "3.5",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Materials and Finishes",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "Defined",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "Undefined",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "6": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.2",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "horizontal dimension",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "mm",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "required_variable_value": {
+        "majority": "10.00",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "actual_variable_value": {
+        "majority": "140.00",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      }
+    },
+    "7": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.29",
+        "matches": 12,
+        "total": 20,
+        "accuracy": 0.6
+      },
+      "checking_variable_name": {
+        "majority": "window_ratio",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "50.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "53.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "8": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.2",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "distance",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "mm",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "50.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "9": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "SR03",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Doors Count",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "10": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "count",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      }
+    },
+    "11": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1010",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "10.76",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "7.32",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "12": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "ECO4",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_name": {
+        "majority": "accessibility",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "Accessible",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "actual_variable_value": {
+        "majority": "Inaccessible",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      }
+    },
+    "13": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "2001",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Thickness",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.31",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "3.52",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "14": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "5726",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "barrier",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "15": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "5001",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "touching_area_percentage",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "3.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "16": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.14",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "ThermalTransmittance",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "0.90",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "5.56",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "17": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "-1.12",
+        "matches": 16,
+        "total": 20,
+        "accuracy": 0.8
+      },
+      "checking_variable_name": {
+        "majority": "barrier height",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.94",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.83",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "18": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.9",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "window_area_ratio",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "10.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "5.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "19": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "-1.5",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "width",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "required_variable_value": {
+        "majority": "2.95",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "actual_variable_value": {
+        "majority": "2.37",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      }
+    },
+    "20": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1933, 1930",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "windows",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 14,
+        "total": 20,
+        "accuracy": 0.7
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 14,
+        "total": 20,
+        "accuracy": 0.7
+      }
+    },
+    "21": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "core_component_type_number": {
+        "majority": "ECO26",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_name": {
+        "majority": "accessibility",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    },
+    "22": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1314",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "53.82",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "102.47",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "23": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.8",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "furniture",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      }
+    },
+    "24": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "0.4",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "21.53",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "11.50",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    },
+    "25": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.7",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "21.53",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "11.50",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "26": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "0.1.203",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "availability",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 16,
+        "total": 20,
+        "accuracy": 0.8
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 16,
+        "total": 20,
+        "accuracy": 0.8
+      }
+    },
+    "27": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "ECO18",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "accessible route connection",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 11,
+        "total": 20,
+        "accuracy": 0.55
+      },
+      "required_variable_value": {
+        "majority": "Connected",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "Not Connected",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "28": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1011",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "component_count",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "2.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "29": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "4.182",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "checking_variable_name": {
+        "majority": "horizontal distance",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.95",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.03",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "30": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1932",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "window_ratio",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "50.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "62.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "31": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "204",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "count",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      }
+    },
+    "32": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1532",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "barrier height",
+        "matches": 14,
+        "total": 20,
+        "accuracy": 0.7
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.28",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "2.95",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "33": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "3908",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "area of touching",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "None",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "actual_variable_value": {
+        "majority": "104.44",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    },
+    "34": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1007",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "length",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.11",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "35": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "402",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "width",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "4.92",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "None",
+        "matches": 9,
+        "total": 20,
+        "accuracy": 0.45
+      }
+    },
+    "36": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.1",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "width",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "required_variable_value": {
+        "majority": "2.95",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "actual_variable_value": {
+        "majority": "1.98",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      }
+    },
+    "37": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "CMR9",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "area",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "sq ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "53.82",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "51.96",
+        "matches": 11,
+        "total": 20,
+        "accuracy": 0.55
+      }
+    },
+    "38": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "EG018",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "window_ratio",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "50.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "54.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "39": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.3",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "minimum components",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 15,
+        "total": 20,
+        "accuracy": 0.75
+      }
+    },
+    "40": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "2.7",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "Materials and Finishes",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "Defined",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "Undefined",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "41": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.4",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "number_of_steps",
+        "matches": 10,
+        "total": 20,
+        "accuracy": 0.5
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "12.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "3.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "42": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "EC26",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "accessibility",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 16,
+        "total": 20,
+        "accuracy": 0.8
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    },
+    "43": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "4815",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "gap",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "in",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.94",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "5.27",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "44": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "-1.12",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "barrier",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "actual_variable_value": {
+        "majority": "0",
+        "matches": 18,
+        "total": 20,
+        "accuracy": 0.9
+      }
+    },
+    "45": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "CR12",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "ceiling height",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "8.86",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "7.74",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "46": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "3.2",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "HandrailHeight",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "mm",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "900.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "785.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "47": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "K04",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "mechanical ventilation units",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "48": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.1",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "slope",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "8.33",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "8.50",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "49": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "3201",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "illumination",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "lux",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "1.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "0.80",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "50": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "2.15",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "AcousticRating",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "dB",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "45.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "38.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "51": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "1.18.2",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "height",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "2.79",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "2.71",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "52": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "4.23",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "fire resistance rating",
+        "matches": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "checking_variable_unit": {
+        "majority": "minutes",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "120.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "60.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "53": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "P-127",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "width",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "8.20",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "7.71",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "54": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "MR08",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "natural light ratio",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "%",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "8.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "4.00",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    },
+    "55": {
+      "regulation_clause": {
+        "majority": "None",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "core_component_type_number": {
+        "majority": "2.4",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_name": {
+        "majority": "clearance",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "checking_variable_unit": {
+        "majority": "ft",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "required_variable_value": {
+        "majority": "3.28",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "actual_variable_value": {
+        "majority": "2.79",
+        "matches": 20,
+        "total": 20,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,204 @@
+/* Sidebar panel fixed to the left */
+#sidebar-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background-color: #ffffff;
+  border-right: 1px solid #ccc;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+/* Sidebar title */
+#sidebar-panel h2 {
+  margin-top: 0;
+  font-size: 18px;
+  margin-top: 2px;            
+  margin-bottom: 10px;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+
+/* Buttons inside sidebar */
+.sidebar-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Updated sidebar buttons style */
+/* All sidebar buttons share this yellow look */
+.sidebar-buttons button {
+  width: 40px;
+  height: 40px;
+  background-color: #ffe59e;
+  border: none;
+  border-radius: 12px;
+  font-size: 22px;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.sidebar-buttons button:hover {
+  background-color: #fddf7d;
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-buttons button span {
+  color: #111; /* Keep icon/text contrast high on yellow */
+}
+
+/* Active state for sync cam */
+#sync-cam-btn.active {
+  background-color: #e3ccfd;
+  color: white;
+  border-color: #e3ccfd
+}
+
+/* Viewer layout */
+#viewer-wrapper {
+  margin-left: 260px; 
+  display: flex;
+  flex-wrap: wrap;                  
+  gap: 26px; /* Space between viewers */
+  justify-content: center; /* Center the row of viewers */
+}
+
+/* Viewer container box (Canvas settings) */
+.viewer-container {
+  width: 30%;
+  aspect-ratio: 16 / 9;
+  background-color: #f0f0f0;
+  position: relative;
+}
+
+
+/* General body style */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #ffffff;
+  background-image: radial-gradient(#c4c4c4 1px, transparent 0);
+  background-size: 16px 16px;
+  background-position: 0 0;
+  position: relative;
+}
+
+
+/* Page title DiffIFC: Design Revision Spotter */
+h1 {
+  margin-left: 280px;
+  margin-top: 2px;                /* Move title closer to top */
+  margin-bottom: 10px;
+  font-size: 18px;                /* title size */
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Load IFC button wrapper */
+.load-ifc-wrapper {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 20;
+  padding: 0;
+}
+
+/* Load IFC button style */
+.load-ifc-btn {
+  background-color: transparent;
+  color: #ffe59e;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 10px;
+  padding: 3px 3px;
+  border: 1px solid #ffe59e;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: none;
+  transition: all 0.2s ease;
+}
+
+.load-ifc-btn:hover {
+  background-color: #ffe59e;
+  color: #111;
+}
+
+/* Floating panel inside viewer container */
+.floating-panel {
+  position: absolute;
+  top: 50px;
+  right: 10px;
+  z-index: 100;
+  max-height: 300px;
+  overflow-y: auto;
+  display: none;
+}
+
+/* Show panel when toggled */
+.options-menu-visible {
+  display: block !important;
+}
+
+/* Custom settings button inside each viewer */
+.viewer-settings-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  width: 30px;
+  height: 30px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+
+.viewer-settings-btn:hover {
+  background: #e0e0e0;
+  transform: scale(1.1);
+}
+
+.viewer-settings-btn span {
+  font-size: 18px;
+  color: #ffe59e;
+}
+
+.transparency-slider {
+  margin-bottom: 35px;
+}
+
+.ifc-name-label {
+  padding: 4px 5px;
+  background-color: transparent;
+  color: #ffe59e;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  text-align: center;
+  border: none; /* no border */
+  border-radius: 8px;
+  box-shadow: none;
+  max-width: 90%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+}

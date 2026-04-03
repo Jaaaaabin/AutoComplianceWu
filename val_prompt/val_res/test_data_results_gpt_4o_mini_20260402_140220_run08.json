@@ -1,0 +1,937 @@
+[
+  {
+    "input": "Rule-Falling-Protection. Slabs must be Guarded against Falling (ARC) Slab[3.10] has adjacent landing components that are too far away. The maximum gap is 100 mm, and the value in the model is 159 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"3.10\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"gap\",\n    \"checking_variable_unit\": \"mm\",\n    \"required_variable_value\": \"100.00\",\n    \"actual_variable_value\": \"159.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "3.10",
+      "core_component_GUID": "None",
+      "checking_variable_name": "gap",
+      "checking_variable_unit": "mm",
+      "required_variable_value": "100.00",
+      "actual_variable_value": "159.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.393
+  },
+  {
+    "input": "Rule-Room-Area. Area of this confidential room space [CMR20] is too small, area of the spaces is 4,84 m2, when the required minimum area is 5,00 m2.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Room\",\n    \"core_component_type_number\": \"CMR20\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"53.82\",\n    \"actual_variable_value\": \"51.96\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Room",
+      "core_component_type_number": "CMR20",
+      "core_component_GUID": "None",
+      "checking_variable_name": "area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "53.82",
+      "actual_variable_value": "51.96",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.663
+  },
+  {
+    "input": "Rule-Stair-Risers. Staircase information Stair[1.3] component(s) have wrong value. The actual value of Property: Pset_StairFlightCommon.NumberOfRiser is 25. ≤ 24.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Stair\",\n    \"core_component_type_number\": \"1.3\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"NumberOfRiser\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"24.00\",\n    \"actual_variable_value\": \"25.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Stair",
+      "core_component_type_number": "1.3",
+      "core_component_GUID": "None",
+      "checking_variable_name": "NumberOfRiser",
+      "checking_variable_unit": "",
+      "required_variable_value": "24.00",
+      "actual_variable_value": "25.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.276
+  },
+  {
+    "input": "Rule-Window-Area. Spaces[2.11] Must Have Enough Window Area The ratio between floor and windows area is 6% when it should be at least 10%.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Window\",\n    \"core_component_type_number\": \"2.11\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"window_area_ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"10.00\",\n    \"actual_variable_value\": \"6.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Window",
+      "core_component_type_number": "2.11",
+      "core_component_GUID": "None",
+      "checking_variable_name": "window_area_ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "10.00",
+      "actual_variable_value": "6.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.854
+  },
+  {
+    "input": "Rule-Material-Requirements. Check if all building compoents have material requirements Roof component(s)[3.5] have wrong value. The actual value of Property: Materials and Finishes.* is undefined. Is Defined .",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Roof\",\n    \"core_component_type_number\": \"3.5\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Materials and Finishes\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"Defined\",\n    \"actual_variable_value\": \"Undefined\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Roof",
+      "core_component_type_number": "3.5",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Materials and Finishes",
+      "checking_variable_unit": "None",
+      "required_variable_value": "Defined",
+      "actual_variable_value": "Undefined",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.584
+  },
+  {
+    "input": "Rule-Slab-Alignment. Slabs - Horizontal dimension from side surface to (STR) Slab[1.2] is 140 mm. The maximum allowed distance is 10 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"1.2\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"horizontal dimension\",\n    \"checking_variable_unit\": \"mm\",\n    \"required_variable_value\": \"10.00\",\n    \"actual_variable_value\": \"140.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "1.2",
+      "core_component_GUID": "None",
+      "checking_variable_name": "horizontal dimension",
+      "checking_variable_unit": "mm",
+      "required_variable_value": "10.00",
+      "actual_variable_value": "140.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.142
+  },
+  {
+    "input": "Rule-Window-Ratio. The ratio between floor and windows area for Space.1.29 : Office[ECO16] is 53 % when it should be at maximum 50 %.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"1.29\",\n    \"core_component_GUID\": \"ECO16\",\n    \"checking_variable_name\": \"window_ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"50.00\",\n    \"actual_variable_value\": \"53.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "1.29",
+      "core_component_GUID": "ECO16",
+      "checking_variable_name": "window_ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "50.00",
+      "actual_variable_value": "53.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.094
+  },
+  {
+    "input": "Rule-MEP-Distance. Distance Between Columns/Beams and MEP components There are 1 component(s) in \"(ARC) L3\" too close to \"(ARC) Column[1.2]\". The minimum distance is 50 mm. - (ELT) Object.1.1 Distance: 0 mm",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Column\",\n    \"core_component_type_number\": \"1.2\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"distance\",\n    \"checking_variable_unit\": \"mm\",\n    \"required_variable_value\": \"50.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Column",
+      "core_component_type_number": "1.2",
+      "core_component_GUID": "None",
+      "checking_variable_name": "distance",
+      "checking_variable_unit": "mm",
+      "required_variable_value": "50.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.473
+  },
+  {
+    "input": "Rule-Door-Requirement. Storage Spaces[SR03] Must Have Doors Count (0) of the components does not match the requirement: ≥ 1.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"SR03\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Doors Count\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "SR03",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Doors Count",
+      "checking_variable_unit": "",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.109
+  },
+  {
+    "input": "Rule-Door-Count. Number of Door Components in Space There are no 'Door'-components in (ARC) Space.1.1 : Live/Work Unit[202] and there should be at least 1.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"None\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"count\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "None",
+      "core_component_GUID": "None",
+      "checking_variable_name": "count",
+      "checking_variable_unit": "",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.268
+  },
+  {
+    "input": "Rule-Space-Area. WrongValueProblem$CLOSET$Space$Area$≥$10.76 sq ft$7.32 sq ft$ Space component(s) have wrong value. The actual value of Property: Area is 7.32 sq ft. ≥ 10.76 sq ft. Ground Floor CLOSET[1010]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Space\",\n    \"core_component_type_number\": \"1010\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"10.76\",\n    \"actual_variable_value\": \"7.32\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Space",
+      "core_component_type_number": "1010",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "10.76",
+      "actual_variable_value": "7.32",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.027
+  },
+  {
+    "input": "Rule-Space-Accessibility. Space.0.28 : Office[ECO4] is inaccessible, because the entrance from the door Door.0.38 is blocked by the desk Furniture.0.28.1. To solve this issue, the desk Furniture.0.28.1 could be moved away from the door Door.0.38.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"ECO4\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"accessibility\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"Accessible\",\n    \"actual_variable_value\": \"Inaccessible\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "ECO4",
+      "core_component_GUID": "None",
+      "checking_variable_name": "accessibility",
+      "checking_variable_unit": "None",
+      "required_variable_value": "Accessible",
+      "actual_variable_value": "Inaccessible",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.135
+  },
+  {
+    "input": "Rule-Wall-Thickness. WrongValueProblem$2nd Floor$Empty Fill$Wall$Thickness$≤$3'-3 3/8\"$3'-6 1/4\"$ Wall component(s) have wrong value. The actual value of Property: Thickness is 3'-6 1/4\". ≤ 3'-3 3/8\". 2nd Floor OFFICE[2001]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Wall\",\n    \"core_component_type_number\": \"2001\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Thickness\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"3.31\",\n    \"actual_variable_value\": \"3.52\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Wall",
+      "core_component_type_number": "2001",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Thickness",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "3.31",
+      "actual_variable_value": "3.52",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.885
+  },
+  {
+    "input": "Rule-Missing-Barrier. MissingBarrier$5615 Slab.4.1[5726] is missing a barrier/barriers. 5th Floor",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"5726\",\n    \"core_component_GUID\": \"5615\",\n    \"checking_variable_name\": \"barrier\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "5726",
+      "core_component_GUID": "5615",
+      "checking_variable_name": "barrier",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.33
+  },
+  {
+    "input": "Rule-Column-Contact. SColumn.4616above Column.4.92 touches components above itself, but the touching area is only 0.07 sq ft, which is 3% of the component's surface. 5th Floor OFFICE[5001]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"5001\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"touching_area_percentage\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"3.00\",\n    \"actual_variable_value\": \"3.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "5001",
+      "core_component_GUID": "None",
+      "checking_variable_name": "touching_area_percentage",
+      "checking_variable_unit": "%",
+      "required_variable_value": "3.00",
+      "actual_variable_value": "3.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.118
+  },
+  {
+    "input": "Rule-Thermal-Performance. Window[1.14] component(s) have wrong value. The actual value of Property: Pset_WindowCommon.ThermalTransmittance is 5.562. The rule allows only ≤ 0.9.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Window\",\n    \"core_component_type_number\": \"1.14\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"ThermalTransmittance\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"0.90\",\n    \"actual_variable_value\": \"5.56\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Window",
+      "core_component_type_number": "1.14",
+      "core_component_GUID": "None",
+      "checking_variable_name": "ThermalTransmittance",
+      "checking_variable_unit": "",
+      "required_variable_value": "0.90",
+      "actual_variable_value": "5.56",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.454
+  },
+  {
+    "input": "Rule-Barrier-Height. (ARC) Slab[-1.12] has barriers that are too low. The required height of a barrier is 1.20 m, and the height in the model is 254 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"-1.12\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"barrier height\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"3.94\",\n    \"actual_variable_value\": \"0.83\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "-1.12",
+      "core_component_GUID": "None",
+      "checking_variable_name": "barrier height",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "3.94",
+      "actual_variable_value": "0.83",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.556
+  },
+  {
+    "input": "Rule-Window-Area. Spaces[1.9] Must Have Enough Window Area The ratio between floor and windows area is 5% when it should be at least 10%.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Window\",\n    \"core_component_type_number\": \"1.9\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"window_area_ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"10.00\",\n    \"actual_variable_value\": \"5.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Window",
+      "core_component_type_number": "1.9",
+      "core_component_GUID": "None",
+      "checking_variable_name": "window_area_ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "10.00",
+      "actual_variable_value": "5.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.142
+  },
+  {
+    "input": "Rule-Door-Width. Escape Route Distance Check Width of (ARC) Door[-1.5] is 724 mm. The minimum door width for 8 occupants is 900 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"-1.5\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"width\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"2.95\",\n    \"actual_variable_value\": \"2.37\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "-1.5",
+      "core_component_GUID": "None",
+      "checking_variable_name": "width",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "2.95",
+      "actual_variable_value": "2.37",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.363
+  },
+  {
+    "input": "Rule-Window-Requirement. SpaceWithoutWindowPIPE SHAFT PIPE SHAFT does not have any windows. PIPE SHAFT[1933], PIPE SHAFT[1930]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"SpaceWithoutWindow\",\n    \"core_component_type_number\": \"1933, 1930\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"windows\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "SpaceWithoutWindow",
+      "core_component_type_number": "1933, 1930",
+      "core_component_GUID": "None",
+      "checking_variable_name": "windows",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.204
+  },
+  {
+    "input": "Rule-Door-Requirement. This Space office doesn't have a door so there is no accessibility to this space. So it Must have a door for this Space-Office[ECO26]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"ECO26\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"accessibility\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "ECO26",
+      "core_component_GUID": "None",
+      "checking_variable_name": "accessibility",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.538
+  },
+  {
+    "input": "Rule-Space-Area. tooLargeSpacesMEN102.47 sq ft Too large MEN spaces. Area of the spaces is 102.47 sq ft, when the allowed maximum area is 53.82 sq ft. Ground Floor MEN[1314]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Space\",\n    \"core_component_type_number\": \"1314\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"53.82\",\n    \"actual_variable_value\": \"102.47\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Space",
+      "core_component_type_number": "1314",
+      "core_component_GUID": "None",
+      "checking_variable_name": "area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "53.82",
+      "actual_variable_value": "102.47",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.331
+  },
+  {
+    "input": "Rule-Furniture-Requirement. Space[1.8] component(s) have no furniture included. The actual value of Property: IFC Type is IfcSpaceType. One Of IfcFurnitureType.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Space\",\n    \"core_component_type_number\": \"1.8\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"furniture\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Space",
+      "core_component_type_number": "1.8",
+      "core_component_GUID": "None",
+      "checking_variable_name": "furniture",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.488
+  },
+  {
+    "input": "Rule-Space-Area. Property Rule Template with Component Filters Space[0.4] component(s) have wrong value. The actual value of Property: Area is 1.07 m2. ≥ 2.00 m2.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Space\",\n    \"core_component_type_number\": \"0.4\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"21.53\",\n    \"actual_variable_value\": \"11.50\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Space",
+      "core_component_type_number": "0.4",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "21.53",
+      "actual_variable_value": "11.50",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.411
+  },
+  {
+    "input": "Rule-Minimum-Area. Space Area Max-Min Too small Live/Work Unit[1.7] spaces. Area of the spaces is 1.07 m2, when the required minimum area is 2.00 m2.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Live/Work Unit\",\n    \"core_component_type_number\": \"1.7\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"21.53\",\n    \"actual_variable_value\": \"11.50\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Live/Work Unit",
+      "core_component_type_number": "1.7",
+      "core_component_GUID": "None",
+      "checking_variable_name": "area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "21.53",
+      "actual_variable_value": "11.50",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.505
+  },
+  {
+    "input": "Rule-Door-Availability. There is no Door available for room [0.1.203]. Hence, no accessibility.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"0.1.203\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"availability\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "0.1.203",
+      "core_component_GUID": "None",
+      "checking_variable_name": "availability",
+      "checking_variable_unit": "",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.503
+  },
+  {
+    "input": "Rule-Accessible-Route. Accessible Route Rule Space: Office[ECO18] is not connected to any accessible route.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"ECO18\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"accessible route connection\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"Connected\",\n    \"actual_variable_value\": \"Not Connected\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "ECO18",
+      "core_component_GUID": "None",
+      "checking_variable_name": "accessible route connection",
+      "checking_variable_unit": "",
+      "required_variable_value": "Connected",
+      "actual_variable_value": "Not Connected",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.405
+  },
+  {
+    "input": "Rule-Component-Count. 2251Operators.AtLeast Count (0) of the components does not match the requirement: ≥ 2. Ground Floor ENTRY VEST.[1011]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Entry Vestibule\",\n    \"core_component_type_number\": \"1011\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"component count\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"2.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Entry Vestibule",
+      "core_component_type_number": "1011",
+      "core_component_GUID": "None",
+      "checking_variable_name": "component count",
+      "checking_variable_unit": "",
+      "required_variable_value": "2.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.226
+  },
+  {
+    "input": "Rule-Wall-Dimensioning. Wall CWrongDimensioning7555 Dimensioning of Wall.4.182 (Wall C) doesn't fulfill the dimensioning requirements.  - Horizontal distance between Door.4.34 and Wall Side is 3/8\". Requirement is Minimum Distance: 3 15/16\". 5th Floor MEN-ACCESSIBLE[5314b], MEN[5314]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Wall\",\n    \"core_component_type_number\": \"4.182\",\n    \"core_component_GUID\": \"5314b\",\n    \"checking_variable_name\": \"horizontal distance\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"3.95\",\n    \"actual_variable_value\": \"0.03\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Wall",
+      "core_component_type_number": "4.182",
+      "core_component_GUID": "5314b",
+      "checking_variable_name": "horizontal distance",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "3.95",
+      "actual_variable_value": "0.03",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.474
+  },
+  {
+    "input": "Rule-Window-Ratio. TooLargeRatioPIPE SHAFTSSpace.1187 The ratio between floor and windows area is 62% when it should be at maximum 50%. Ground Floor PIPE SHAFT[1932]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"PIPE SHAFT\",\n    \"core_component_type_number\": \"1932\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"window_ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"50.00\",\n    \"actual_variable_value\": \"62.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "PIPE SHAFT",
+      "core_component_type_number": "1932",
+      "core_component_GUID": "None",
+      "checking_variable_name": "window_ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "50.00",
+      "actual_variable_value": "62.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.616
+  },
+  {
+    "input": "Rule-Window-Count. Number of Window Components in Space There are no 'Windows'-components in (ARC) Space.1.2 : Bedroom[204] and there should be at least 1.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Window\",\n    \"core_component_type_number\": \"204\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"count\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Window",
+      "core_component_type_number": "204",
+      "core_component_GUID": "None",
+      "checking_variable_name": "count",
+      "checking_variable_unit": "",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.107
+  },
+  {
+    "input": "Rule-Barrier-Height. ShortVertical$4502 Slab.0.2[1532] has barriers that are too low. The required height of a barrier is 3'-3 3/8\", and the height in the model is 2'-11 7/16\". Ground Floor",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"1532\",\n    \"core_component_GUID\": \"4502\",\n    \"checking_variable_name\": \"height\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"3.28\",\n    \"actual_variable_value\": \"2.95\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "1532",
+      "core_component_GUID": "4502",
+      "checking_variable_name": "height",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "3.28",
+      "actual_variable_value": "2.95",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.581
+  },
+  {
+    "input": "Rule-Space-Contact. - Space touches slab, roof, or space surface below itself, but the area of touching is only 104.44 sq ft, which is 46% of the components surface.  3rd Floor STAIR #6[3908]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Stair\",\n    \"core_component_type_number\": \"3908\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"area of touching\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"None\",\n    \"actual_variable_value\": \"104.44\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Stair",
+      "core_component_type_number": "3908",
+      "core_component_GUID": "None",
+      "checking_variable_name": "area of touching",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "None",
+      "actual_variable_value": "104.44",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.916
+  },
+  {
+    "input": "Rule-Space-Alignment. - Space perimeter is not totally aligned with bounding components. The total length of these segments is 1 3/8\".  Ground Floor OFFICE[1007]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"1007\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"length\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"None\",\n    \"actual_variable_value\": \"0.11\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "1007",
+      "core_component_GUID": "None",
+      "checking_variable_name": "length",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "None",
+      "actual_variable_value": "0.11",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.999
+  },
+  {
+    "input": "Rule-Corridor-Width. Corridor Clear Width (ARC) Space.2.2 : Corridor[402] has not enough room for corridor with width of 1.50 m.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Corridor\",\n    \"core_component_type_number\": \"402\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"width\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"4.92\",\n    \"actual_variable_value\": \"4.92\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Corridor",
+      "core_component_type_number": "402",
+      "core_component_GUID": "None",
+      "checking_variable_name": "width",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "4.92",
+      "actual_variable_value": "4.92",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.171
+  },
+  {
+    "input": "Rule-Door-Width. Escape Route Check Width of (ARC) Door[1.1] is 603 mm. The minimum door width for 3 occupants is 900 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"1.1\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"width\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"2.95\",\n    \"actual_variable_value\": \"1.98\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "1.1",
+      "core_component_GUID": "None",
+      "checking_variable_name": "width",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "2.95",
+      "actual_variable_value": "1.98",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.236
+  },
+  {
+    "input": "Rule-Space-Area. The area of the space Space.2.22 : Confidential meetings room[CMR9] is 4,84 m2 (too small), when the required minimum area is 5,00 m2.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Space\",\n    \"core_component_type_number\": \"CMR9\",\n    \"core_component_GUID\": \"Space.2.22\",\n    \"checking_variable_name\": \"area\",\n    \"checking_variable_unit\": \"sq ft\",\n    \"required_variable_value\": \"53.82\",\n    \"actual_variable_value\": \"51.96\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Space",
+      "core_component_type_number": "CMR9",
+      "core_component_GUID": "Space.2.22",
+      "checking_variable_name": "area",
+      "checking_variable_unit": "sq ft",
+      "required_variable_value": "53.82",
+      "actual_variable_value": "51.96",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.44
+  },
+  {
+    "input": "Rule-Window-Ratio. The ratio between floor and windows area for Office[EG018] is 54% when it should be at maximum 50%.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Office\",\n    \"core_component_type_number\": \"EG018\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"window_ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"50.00\",\n    \"actual_variable_value\": \"54.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Office",
+      "core_component_type_number": "EG018",
+      "core_component_GUID": "None",
+      "checking_variable_name": "window_ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "50.00",
+      "actual_variable_value": "54.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.314
+  },
+  {
+    "input": "Rule-Column-Content. Columns There are no components inside (ARC) Column[1.3] and there should be at least 1.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Column\",\n    \"core_component_type_number\": \"1.3\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"minimum components\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Column",
+      "core_component_type_number": "1.3",
+      "core_component_GUID": "None",
+      "checking_variable_name": "minimum components",
+      "checking_variable_unit": "",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.071
+  },
+  {
+    "input": "Rule-Material-Requirements. Check if all building compoents have material requirements Roof component(s)[2.7] have wrong value. The actual value of Property: Materials and Finishes.* is undefined. Is Defined .",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Roof\",\n    \"core_component_type_number\": \"2.7\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"Materials and Finishes\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"Defined\",\n    \"actual_variable_value\": \"Undefined\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Roof",
+      "core_component_type_number": "2.7",
+      "core_component_GUID": "None",
+      "checking_variable_name": "Materials and Finishes",
+      "checking_variable_unit": "None",
+      "required_variable_value": "Defined",
+      "actual_variable_value": "Undefined",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.91
+  },
+  {
+    "input": "Rule-Stair-Steps. 504.2 Treads and Risers Stair (ARC) Stair[-1.4] has 3 steps. The minimum number of steps is 12 steps.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Stair\",\n    \"core_component_type_number\": \"1.4\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"number of steps\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"12.00\",\n    \"actual_variable_value\": \"3.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Stair",
+      "core_component_type_number": "1.4",
+      "core_component_GUID": "None",
+      "checking_variable_name": "number of steps",
+      "checking_variable_unit": "",
+      "required_variable_value": "12.00",
+      "actual_variable_value": "3.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.89
+  },
+  {
+    "input": "Rule-Door-Requirement. - The office room[EC26] is not accessible at all because it has no Door.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Door\",\n    \"core_component_type_number\": \"EC26\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"accessibility\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Door",
+      "core_component_type_number": "EC26",
+      "core_component_GUID": "None",
+      "checking_variable_name": "accessibility",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.961
+  },
+  {
+    "input": "Rule-Landing-Gap. FarHorizontal$7749 Slab.3.1[4815] has adjacent landing components that are too far away. The maximum gap is 3 15/16\", and the value in the model is 5'-3 1/4\". 4th Floor",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Landing\",\n    \"core_component_type_number\": \"4815\",\n    \"core_component_GUID\": \"7749\",\n    \"checking_variable_name\": \"gap\",\n    \"checking_variable_unit\": \"in\",\n    \"required_variable_value\": \"3.94\",\n    \"actual_variable_value\": \"5.27\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Landing",
+      "core_component_type_number": "4815",
+      "core_component_GUID": "7749",
+      "checking_variable_name": "gap",
+      "checking_variable_unit": "in",
+      "required_variable_value": "3.94",
+      "actual_variable_value": "5.27",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.147
+  },
+  {
+    "input": "Rule-Missing-Barrier. Horizontal Structures must be Guarded against Falling (ARC) Slab[-1.12] is missing a barrier/barriers.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Slab\",\n    \"core_component_type_number\": \"-1.12\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"barrier\",\n    \"checking_variable_unit\": \"None\",\n    \"required_variable_value\": \"1\",\n    \"actual_variable_value\": \"0\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Slab",
+      "core_component_type_number": "-1.12",
+      "core_component_GUID": "None",
+      "checking_variable_name": "barrier",
+      "checking_variable_unit": "None",
+      "required_variable_value": "1",
+      "actual_variable_value": "0",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.892
+  },
+  {
+    "input": "Rule-Ceiling-Height. Ceiling Height Requirements Space.3.15 : Conference Room[CR12] has insufficient ceiling height. The actual value is 2.35 m when the minimum requirement is 2.70 m.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Conference Room\",\n    \"core_component_type_number\": \"CR12\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"ceiling height\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"8.86\",\n    \"actual_variable_value\": \"7.74\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Conference Room",
+      "core_component_type_number": "CR12",
+      "core_component_GUID": "None",
+      "checking_variable_name": "ceiling height",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "8.86",
+      "actual_variable_value": "7.74",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.007
+  },
+  {
+    "input": "Rule-Handrail-Height. Handrail Compliance Issue Stair[3.2] component(s) have wrong value. The actual value of Property: Pset_StairCommon.HandrailHeight is 785 mm. The rule requires ≥ 900 mm and ≤ 1000 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Stair\",\n    \"core_component_type_number\": \"3.2\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"HandrailHeight\",\n    \"checking_variable_unit\": \"mm\",\n    \"required_variable_value\": \"900.00\",\n    \"actual_variable_value\": \"785.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Stair",
+      "core_component_type_number": "3.2",
+      "core_component_GUID": "None",
+      "checking_variable_name": "HandrailHeight",
+      "checking_variable_unit": "mm",
+      "required_variable_value": "900.00",
+      "actual_variable_value": "785.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.169
+  },
+  {
+    "input": "Rule-Ventilation-Requirements. Ventilation Requirements Space.4.7 : Kitchen[K04] does not have sufficient ventilation. Count (0) of the components does not match the requirement: ≥ 1 mechanical ventilation unit.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Kitchen\",\n    \"core_component_type_number\": \"K04\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"mechanical ventilation units\",\n    \"checking_variable_unit\": \"\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Kitchen",
+      "core_component_type_number": "K04",
+      "core_component_GUID": "None",
+      "checking_variable_name": "mechanical ventilation units",
+      "checking_variable_unit": "",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.108
+  },
+  {
+    "input": "Rule-Ramp-Slope. Ramp Slope Violation (ARC) Ramp[1.1] has excessive slope. The actual slope is 8.5% when the maximum allowed slope for accessible ramps is 8.33%. Ground Floor",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Ramp\",\n    \"core_component_type_number\": \"1.1\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"slope\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"8.33\",\n    \"actual_variable_value\": \"8.50\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Ramp",
+      "core_component_type_number": "1.1",
+      "core_component_GUID": "None",
+      "checking_variable_name": "slope",
+      "checking_variable_unit": "%",
+      "required_variable_value": "8.33",
+      "actual_variable_value": "8.50",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.205
+  },
+  {
+    "input": "Rule-Emergency-Lighting. Emergency Lighting Coverage (ELT) Emergency Light[3.9] does not provide adequate coverage. The illumination at floor level is 0.8 lux when the minimum requirement is 1.0 lux. 3rd Floor CORRIDOR[3201]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Corridor\",\n    \"core_component_type_number\": \"3201\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"illumination\",\n    \"checking_variable_unit\": \"lux\",\n    \"required_variable_value\": \"1.00\",\n    \"actual_variable_value\": \"0.80\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Corridor",
+      "core_component_type_number": "3201",
+      "core_component_GUID": "None",
+      "checking_variable_name": "illumination",
+      "checking_variable_unit": "lux",
+      "required_variable_value": "1.00",
+      "actual_variable_value": "0.80",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.205
+  },
+  {
+    "input": "Rule-Acoustic-Rating. Acoustic Performance Wall[2.15] component(s) have wrong value. The actual value of Property: Pset_WallCommon.AcousticRating is 38 dB. The rule requires ≥ 45 dB for separation between residential units.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Wall\",\n    \"core_component_type_number\": \"2.15\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"AcousticRating\",\n    \"checking_variable_unit\": \"dB\",\n    \"required_variable_value\": \"45.00\",\n    \"actual_variable_value\": \"38.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Wall",
+      "core_component_type_number": "2.15",
+      "core_component_GUID": "None",
+      "checking_variable_name": "AcousticRating",
+      "checking_variable_unit": "dB",
+      "required_variable_value": "45.00",
+      "actual_variable_value": "38.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.441
+  },
+  {
+    "input": "Rule-Grab-Bar. Toilet Accessibility Requirements Space.1.18 : Accessible Restroom[WC-ACC] has clearance issues. Component (ARC) Grab Bar[1.18.2] is positioned 825 mm from floor level when the requirement is 850 mm ± 25 mm.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Grab Bar\",\n    \"core_component_type_number\": \"1.18.2\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"height\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"2.79\",\n    \"actual_variable_value\": \"2.71\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Grab Bar",
+      "core_component_type_number": "1.18.2",
+      "core_component_GUID": "None",
+      "checking_variable_name": "height",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "2.79",
+      "actual_variable_value": "2.71",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.04
+  },
+  {
+    "input": "Rule-Fire-Rating. Fire Resistance Rating (STR) Wall[4.23] has insufficient fire resistance. The actual value of Property: Pset_WallCommon.FireRating is 60 minutes. The rule requires ≥ 120 minutes for fire separation walls. 4th Floor",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Wall\",\n    \"core_component_type_number\": \"4.23\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"fire resistance rating\",\n    \"checking_variable_unit\": \"minutes\",\n    \"required_variable_value\": \"120.00\",\n    \"actual_variable_value\": \"60.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Wall",
+      "core_component_type_number": "4.23",
+      "core_component_GUID": "None",
+      "checking_variable_name": "fire resistance rating",
+      "checking_variable_unit": "minutes",
+      "required_variable_value": "120.00",
+      "actual_variable_value": "60.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.067
+  },
+  {
+    "input": "Rule-Parking-Dimensions. Parking Space Dimensions (ARC) Parking Space[P-127] has insufficient width. The actual width is 2.35 m when the minimum required width for standard parking is 2.50 m. Basement Level B1",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Parking Space\",\n    \"core_component_type_number\": \"P-127\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"width\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"8.20\",\n    \"actual_variable_value\": \"7.71\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Parking Space",
+      "core_component_type_number": "P-127",
+      "core_component_GUID": "None",
+      "checking_variable_name": "width",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "8.20",
+      "actual_variable_value": "7.71",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.918
+  },
+  {
+    "input": "Rule-Natural-Light. Natural Light Requirements Space.2.19 : Meeting Room[MR08] has insufficient natural light. The ratio between floor and glazed area is 4% when it should be at least 8% for occupied spaces.",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Meeting Room\",\n    \"core_component_type_number\": \"MR08\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"natural light ratio\",\n    \"checking_variable_unit\": \"%\",\n    \"required_variable_value\": \"8.00\",\n    \"actual_variable_value\": \"4.00\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Meeting Room",
+      "core_component_type_number": "MR08",
+      "core_component_GUID": "None",
+      "checking_variable_name": "natural light ratio",
+      "checking_variable_unit": "%",
+      "required_variable_value": "8.00",
+      "actual_variable_value": "4.00",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 1.713
+  },
+  {
+    "input": "Rule-Panel-Clearance. Electrical Panel Clearance (ELT) Electrical Panel[2.4] does not have adequate working clearance. The actual clearance is 850 mm when the minimum required clearance is 1000 mm. 2nd Floor ELECTRICAL ROOM[2501]",
+    "output": "{\n    \"regulation_clause\": \"None\",\n    \"core_component_type\": \"Electrical Panel\",\n    \"core_component_type_number\": \"2.4\",\n    \"core_component_GUID\": \"None\",\n    \"checking_variable_name\": \"clearance\",\n    \"checking_variable_unit\": \"ft\",\n    \"required_variable_value\": \"3.28\",\n    \"actual_variable_value\": \"2.79\"\n}",
+    "final": {
+      "regulation_clause": "None",
+      "core_component_type": "Electrical Panel",
+      "core_component_type_number": "2.4",
+      "core_component_GUID": "None",
+      "checking_variable_name": "clearance",
+      "checking_variable_unit": "ft",
+      "required_variable_value": "3.28",
+      "actual_variable_value": "2.79",
+      "bcf_id": "",
+      "other_component_GUID": []
+    },
+    "time": 2.093
+  }
+]

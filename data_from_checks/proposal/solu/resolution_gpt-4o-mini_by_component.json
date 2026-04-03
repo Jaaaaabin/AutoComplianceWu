@@ -1,0 +1,73 @@
+{
+  "DOOR": {
+    "CREATE": {
+      "Space": [
+        "1006_2_1",
+        "1007_1_1",
+        "1009_1",
+        "1017_2"
+      ]
+    },
+    "MODIFY": {
+      "Element": [
+        "1007_1_1"
+      ],
+      "Space": [
+        "1007_1_1",
+        "1017_2"
+      ]
+    }
+  },
+  "RAMP": {
+    "CREATE": {
+      "Space": [
+        "1104_3"
+      ]
+    }
+  },
+  "SLAB": {
+    "MODIFY": {
+      "Space": [
+        "1104_3"
+      ]
+    }
+  },
+  "STAIR": {
+    "CREATE": {
+      "BuildingStorey": [
+        "1017_2"
+      ]
+    },
+    "MODIFY": {
+      "BuildingStorey": [
+        "1017_2"
+      ]
+    }
+  },
+  "WALL": {
+    "MODIFY": {
+      "Space": [
+        "1006_2_1",
+        "1020_2",
+        "1204_2"
+      ]
+    },
+    "SWAP": {
+      "ElementFamilyType": [
+        "1020_2"
+      ]
+    }
+  },
+  "WINDOW": {
+    "CREATE": {
+      "Space": [
+        "1204_2"
+      ]
+    },
+    "SWAP": {
+      "ElementFamilyType": [
+        "1204_2"
+      ]
+    }
+  }
+}

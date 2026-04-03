@@ -1,0 +1,9 @@
+# Ignore everything in this directory
+*
+
+# Except this file
+!.gitignore
+
+# Except the test revit file
+!0000.rvt
+!0000-moreissues.rvt

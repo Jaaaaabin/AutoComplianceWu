@@ -1,0 +1,19 @@
+# Ignore everything by default
+node_modules/*
+
+# Keep public/ folder itself (but not its contents)
+!public/
+public/*
+
+# Keep this file
+!.gitignore
+
+# Keep all of src/
+!src/
+!src/**
+
+# Ignore build artifacts and logs
+*.html
+*.css
+*.js
+*.json

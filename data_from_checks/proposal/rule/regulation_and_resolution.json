@@ -1,0 +1,67 @@
+{
+  "1006_2_1": {
+    "regulation": "Two exits or exit access doorways from any space shall be provided where the design occupant load or the common path of egress travel distance exceeds the values required.",
+    "issue_interpretation": "The interior space does not provide enough independent exits for the number of occupants or the egress travel conditions.",
+    "conceptual_resolutions": [
+        "Add another door for the interior space.",
+        "Shift wall positions to lower the occupant load of the space."
+    ]
+},
+
+  "1007_1_1": {
+    "regulation": "Two required exits shall be placed a distance apart equal to not less than one-half of the diagonal dimension of the building or area served.",
+    "issue_interpretation": "The exits are too close to each other, reducing their ability to provide independent egress paths.",
+      "conceptual_resolutions": [
+        "Relocate one door to the opposite side of the same wall.",
+        "Move exit elements so they are more evenly spread out within the interior space.",
+        "Add another door for the interior space."
+    ]
+},
+
+  "1009_1": {
+    "regulation": "Accessible spaces shall be provided with not less than one accessible means of egress.",    
+    "issue_interpretation": "The accessible space does not provide at least one continuous means of egress.",
+    "conceptual_resolutions": [
+        "Add another door to improve exit access from the current interior space."
+    ]
+},
+
+  "1017_2": {
+    "regulation": "Exit access travel distance shall not exceed the specified values.",
+    "issue_interpretation": "The travel distance from a room to the nearest exit exceeds the permitted maximum.",
+    "conceptual_resolutions": [
+        "Add another door to make the interior space more accessible.",
+        "Adjust the placement of the doors within the interior space.",
+        "Add another stair to shorten the vertical travel distance for the whole floor.",
+        "Relocate the stair to improve circulation within the entire floor layout."
+    ]
+},
+
+  "1020_2": {
+    "regulation": "The minimum corridor width shall be not less than the specified value.",
+    "issue_interpretation": "The corridor width falls below the required minimum for safe egress.",
+    "conceptual_resolutions": [
+        "Use walls of a different wall type to create a wider passage.",
+        "Shift wall positions to achieve enough clear width."
+    ]
+},
+
+  "1104_3": {
+    "regulation": "Where a building or portion of a building is required to be accessible, at least one accessible route shall be provided to each portion of the building accessible building entrances connecting accessible pedestrian walkways and to the public way.",
+    "issue_interpretation": "The accessible portion of the building is not connected by at least one continuous accessible route to the required building areas or entrance connections.", 
+    "conceptual_resolutions": [
+        "Add an accessible ramp for the space to create a continuous accessible route.",
+        "Adjust the floor elevation of the interior space to match the levels of the others."
+    ]
+},
+
+  "1204_2": {
+    "regulation": "The minimum net glazed area shall be not less than 8 percent of the floor area of the room served.",
+    "issue_interpretation": "The room does not provide enough glazed opening area in relation to its floor area.",
+    "conceptual_resolutions": [
+        "Use windows of a different window type to create wider window openings.",
+        "Add another window to raise the total glazed area of the interior space.",
+        "Shift wall positions to reduce the room area of the interior space."
+    ]
+}
+}

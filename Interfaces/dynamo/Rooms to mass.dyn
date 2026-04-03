@@ -1,0 +1,813 @@
+{
+  "Uuid": "3c9d0464-8643-5ffe-96e5-ab1769818209",
+  "IsCustomNode": false,
+  "Description": "",
+  "Name": "Rooms to mass",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [
+    {
+      "Id": "4fc0aa1befea4a1c814a093e1fb1bab9",
+      "Name": "Categories",
+      "Type": "selection",
+      "Type2": "dropdownSelection",
+      "Value": "OST_Rooms",
+      "Description": "All built-in categories.",
+      "SelectedIndex": 497
+    }
+  ],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Elements.Element.Geometry",
+      "Id": "54a8fa0aa53e4c9d9f4de8698e25cc41",
+      "Inputs": [
+        {
+          "Id": "6d55032feae3496d9f49232ba3c4af25",
+          "Name": "element",
+          "Description": "Revit.Elements.Element",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "2c73e32868fb4bb58eaa364f29277966",
+          "Name": "var[]",
+          "Description": "var[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Get all of the Geometry associated with this object\n\nElement.Geometry ( ): var[]"
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.ElementsOfCategory, DSRevitNodesUI",
+      "NodeType": "ExtensionNode",
+      "Id": "e804271936b34ab08e8f3d000088eb58",
+      "Inputs": [
+        {
+          "Id": "d79e02f85a6b461089fe7b0d2a84eea3",
+          "Name": "Category",
+          "Description": "The Category",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "e6cb286427cc4764a9ff20fdb18bbf80",
+          "Name": "Elements",
+          "Description": "An element class.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Get all elements of the specified category from the model."
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.Categories, DSRevitNodesUI",
+      "SelectedIndex": 497,
+      "SelectedString": "OST_Rooms",
+      "NodeType": "ExtensionNode",
+      "Id": "4fc0aa1befea4a1c814a093e1fb1bab9",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "263a48329b144f0eb9f8fbd2babcdd0a",
+          "Name": "Category",
+          "Description": "The selected Category.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "All built-in categories."
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.Categories, DSRevitNodesUI",
+      "SelectedIndex": 700,
+      "SelectedString": "OST_Walls",
+      "NodeType": "ExtensionNode",
+      "Id": "482e7ab0cce84a0087f1165677117ff4",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "fef1326cde154353a401b1075bc5fed6",
+          "Name": "Category",
+          "Description": "The selected Category.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "All built-in categories."
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.ElementsOfCategory, DSRevitNodesUI",
+      "NodeType": "ExtensionNode",
+      "Id": "bf4e1730c8584f798c1f3680e0ee12db",
+      "Inputs": [
+        {
+          "Id": "b162063734ff4d59965481ff395e3679",
+          "Name": "Category",
+          "Description": "The Category",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "bcb4063d27864ea78f2a1888a03945f0",
+          "Name": "Elements",
+          "Description": "An element class.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Get all elements of the specified category from the model."
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Elements.Element.Geometry",
+      "Id": "9e5d4454c94f45d6af2ba35fb5a3a691",
+      "Inputs": [
+        {
+          "Id": "fd8166e2b0a344bf809bc67e67d1a6c1",
+          "Name": "element",
+          "Description": "Revit.Elements.Element",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "8796c78be79a48f3859919faf9d3cc01",
+          "Name": "var[]",
+          "Description": "var[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Get all of the Geometry associated with this object\n\nElement.Geometry ( ): var[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Modifiers.GeometryColor.ByGeometryColor@Autodesk.DesignScript.Geometry.Geometry,DSCore.Color",
+      "Id": "4c3917be9e59400198f64a698c510f5a",
+      "Inputs": [
+        {
+          "Id": "d9b4e389f03f4e17b03a3254b678bea6",
+          "Name": "geometry",
+          "Description": "The geometry to which you would like to apply color.\n\nGeometry",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "aaf5c93e08c14e51b1f2e4970babdb14",
+          "Name": "color",
+          "Description": "The color.\n\nColor",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "58c5388705e3477bac7e898cda5bc7b3",
+          "Name": "GeometryColor",
+          "Description": "A Display object.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Display geometry using a color.\n\nGeometryColor.ByGeometryColor (geometry: Geometry, color: Color): GeometryColor"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.ColorPalette, CoreNodeModels",
+      "InputValue": {
+        "R": 255,
+        "G": 160,
+        "B": 122,
+        "A": 255
+      },
+      "NodeType": "ColorInputNode",
+      "Id": "6891a7554038441a9089a2e353f483f6",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "c5fe386e15c6478faaf1c71138771e41",
+          "Name": "Color",
+          "Description": "Selected Color.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Select a Color from the palette"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Modifiers.GeometryColor.ByGeometryColor@Autodesk.DesignScript.Geometry.Geometry,DSCore.Color",
+      "Id": "a8cf00b771ff4ddeafdd4a77b4820f28",
+      "Inputs": [
+        {
+          "Id": "9d51a7ce4f084201a78bf6cfd8b46933",
+          "Name": "geometry",
+          "Description": "The geometry to which you would like to apply color.\n\nGeometry",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "f90e879b7498436d946d03b6d1a3e8d2",
+          "Name": "color",
+          "Description": "The color.\n\nColor",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "cde961b20223432f92d781d36a04b6df",
+          "Name": "GeometryColor",
+          "Description": "A Display object.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Display geometry using a color.\n\nGeometryColor.ByGeometryColor (geometry: Geometry, color: Color): GeometryColor"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.ColorPalette, CoreNodeModels",
+      "InputValue": {
+        "R": 0,
+        "G": 0,
+        "B": 255,
+        "A": 255
+      },
+      "NodeType": "ColorInputNode",
+      "Id": "ca5b7f30268a44c981498859266ba2ae",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "d1ee1e2cea83480eb187e2c727403d23",
+          "Name": "Color",
+          "Description": "Selected Color.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Select a Color from the palette"
+    },
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "NodeType": "PythonScriptNode",
+      "Code": "import clr\r\nclr.AddReference(\"RevitAPI\")\r\nclr.AddReference(\"RevitServices\")\r\nfrom Autodesk.Revit.DB import ElementId\r\nfrom RevitServices.Persistence import DocumentManager\r\nfrom System.Collections.Generic import List\r\n\r\n# Get current Revit document and UI application\r\ndoc = DocumentManager.Instance.CurrentDBDocument\r\nuiapp = DocumentManager.Instance.CurrentUIApplication\r\nuidoc = uiapp.ActiveUIDocument\r\n\r\n# Input\r\nids = IN[0]\r\n\r\n# Ensure list\r\nif not isinstance(ids, list):\r\n    ids = [ids]\r\n\r\n# Convert to ElementIds\r\nelemIds = [ElementId(id) for id in ids]\r\n\r\n# Select in UI\r\nuidoc.Selection.SetElementIds(List[ElementId](elemIds))\r\n\r\n# Retrieve actual element objects\r\nelements = [doc.GetElement(eid) for eid in elemIds]\r\n\r\n# Output elements directly\r\nOUT = elements",
+      "Engine": "CPython3",
+      "EngineName": "CPython3",
+      "VariableInputPorts": true,
+      "Id": "96423ed9cfce48019d635d5fba9e6b65",
+      "Inputs": [
+        {
+          "Id": "902cdd70d566410581e86526b3fe94ae",
+          "Name": "IN[0]",
+          "Description": "Input #0",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4759c513a7fd40aa9b6a288bc56060a4",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "NodeType": "CodeBlockNode",
+      "Code": "365172;",
+      "Id": "3b60b5c9b84e4f72bbdd19633279e972",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "360827cf37e2472fa1c9aa18509d2a31",
+          "Name": "",
+          "Description": "Value of expression at line 1",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Elements.Element.Geometry",
+      "Id": "6f1dd58c22174f859c5643358d52a0bc",
+      "Inputs": [
+        {
+          "Id": "6495b2d19dac4b9e901200e6794d1903",
+          "Name": "element",
+          "Description": "Revit.Elements.Element",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "15c4f1f22277401aafe1ce1055358a3c",
+          "Name": "var[]",
+          "Description": "var[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Get all of the Geometry associated with this object\n\nElement.Geometry ( ): var[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Modifiers.GeometryColor.ByGeometryColor@Autodesk.DesignScript.Geometry.Geometry,DSCore.Color",
+      "Id": "7608349f5d4141638b61ce27161da560",
+      "Inputs": [
+        {
+          "Id": "969f23db997845528217103db87ed490",
+          "Name": "geometry",
+          "Description": "The geometry to which you would like to apply color.\n\nGeometry",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "d9780b6ab2ff42a0a279515ce1b93b2d",
+          "Name": "color",
+          "Description": "The color.\n\nColor",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "17e5faaf34014d07af1d1c3f41140712",
+          "Name": "GeometryColor",
+          "Description": "A Display object.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Display geometry using a color.\n\nGeometryColor.ByGeometryColor (geometry: Geometry, color: Color): GeometryColor"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.ColorPalette, CoreNodeModels",
+      "InputValue": {
+        "R": 255,
+        "G": 0,
+        "B": 0,
+        "A": 255
+      },
+      "NodeType": "ColorInputNode",
+      "Id": "605b4e93440d4ea98d9a51c0cf0bbcb2",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "7cea53307e6c4ca48e736c28c6b4d81a",
+          "Name": "Color",
+          "Description": "Selected Color.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Select a Color from the palette"
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "2c73e32868fb4bb58eaa364f29277966",
+      "End": "9d51a7ce4f084201a78bf6cfd8b46933",
+      "Id": "efa1951c5ca94443b1733de2ebeb782c",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "e6cb286427cc4764a9ff20fdb18bbf80",
+      "End": "6d55032feae3496d9f49232ba3c4af25",
+      "Id": "9f97d31612d7450a90e9b0d43545f013",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "263a48329b144f0eb9f8fbd2babcdd0a",
+      "End": "d79e02f85a6b461089fe7b0d2a84eea3",
+      "Id": "c24fbf6965094b239e9e7cb98f1cf030",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fef1326cde154353a401b1075bc5fed6",
+      "End": "b162063734ff4d59965481ff395e3679",
+      "Id": "13e3f1d2d96d4b77879d2ee407244b09",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "bcb4063d27864ea78f2a1888a03945f0",
+      "End": "fd8166e2b0a344bf809bc67e67d1a6c1",
+      "Id": "21b5bb99280a48f0bae36593d3edeff5",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "8796c78be79a48f3859919faf9d3cc01",
+      "End": "d9b4e389f03f4e17b03a3254b678bea6",
+      "Id": "720eb87b172e40c39e5af689c43d088f",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "c5fe386e15c6478faaf1c71138771e41",
+      "End": "f90e879b7498436d946d03b6d1a3e8d2",
+      "Id": "f31e714de2d34f518b616dda325c724a",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "d1ee1e2cea83480eb187e2c727403d23",
+      "End": "aaf5c93e08c14e51b1f2e4970babdb14",
+      "Id": "88c1812a5c244ddaabf7744680006e21",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "4759c513a7fd40aa9b6a288bc56060a4",
+      "End": "6495b2d19dac4b9e901200e6794d1903",
+      "Id": "0b3fe54f9973443886048d2c84483182",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "360827cf37e2472fa1c9aa18509d2a31",
+      "End": "902cdd70d566410581e86526b3fe94ae",
+      "Id": "1baa712138154ddeb6fefcc41a73de5c",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "15c4f1f22277401aafe1ce1055358a3c",
+      "End": "969f23db997845528217103db87ed490",
+      "Id": "37bf4218e47a48acb64631a4f13f4968",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "7cea53307e6c4ca48e736c28c6b4d81a",
+      "End": "d9780b6ab2ff42a0a279515ce1b93b2d",
+      "Id": "00da8eeb6451475384cf31b5d012f684",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [],
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [
+    {
+      "ExtensionGuid": "28992e1d-abb9-417f-8b1b-05e053bee670",
+      "Name": "Properties",
+      "Version": "2.16",
+      "Data": {}
+    },
+    {
+      "ExtensionGuid": "DFBD9CC0-DB40-457A-939E-8C8555555A9D",
+      "Name": "Generative Design",
+      "Version": "3.0",
+      "Data": {}
+    }
+  ],
+  "Author": "None provided",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": true,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "2.16.4.10216",
+      "RunType": "Automatic",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "Background Preview",
+      "EyeX": -17.329070091247559,
+      "EyeY": 23.677163124084473,
+      "EyeZ": 3.7572946548461914,
+      "LookX": 22.096471786499023,
+      "LookY": -16.922344207763672,
+      "LookZ": -13.365105628967285,
+      "UpX": 0.30464902520179749,
+      "UpY": 0.93447005748748779,
+      "UpZ": -0.18426820635795593
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Name": "Element.Geometry",
+        "ShowGeometry": true,
+        "Id": "54a8fa0aa53e4c9d9f4de8698e25cc41",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2682.3218284334471,
+        "Y": -770.660269874892
+      },
+      {
+        "Name": "All Elements of Category",
+        "ShowGeometry": true,
+        "Id": "e804271936b34ab08e8f3d000088eb58",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2325.17897129059,
+        "Y": -770.660269874892
+      },
+      {
+        "Name": "Categories",
+        "ShowGeometry": true,
+        "Id": "4fc0aa1befea4a1c814a093e1fb1bab9",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 1989.1789712905902,
+        "Y": -770.660269874892
+      },
+      {
+        "Name": "Categories",
+        "ShowGeometry": true,
+        "Id": "482e7ab0cce84a0087f1165677117ff4",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 1980.9030842609986,
+        "Y": -386.27378240244127
+      },
+      {
+        "Name": "All Elements of Category",
+        "ShowGeometry": true,
+        "Id": "bf4e1730c8584f798c1f3680e0ee12db",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2316.9030842609945,
+        "Y": -386.27378240244127
+      },
+      {
+        "Name": "Element.Geometry",
+        "ShowGeometry": true,
+        "Id": "9e5d4454c94f45d6af2ba35fb5a3a691",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2674.0459414038546,
+        "Y": -386.27378240244127
+      },
+      {
+        "Name": "GeometryColor.ByGeometryColor",
+        "ShowGeometry": true,
+        "Id": "4c3917be9e59400198f64a698c510f5a",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2985.4745128324248,
+        "Y": -329.27378240244127
+      },
+      {
+        "Name": "Color Palette",
+        "ShowGeometry": true,
+        "Id": "6891a7554038441a9089a2e353f483f6",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2682.3218284334471,
+        "Y": -622.66026987489215
+      },
+      {
+        "Name": "GeometryColor.ByGeometryColor",
+        "ShowGeometry": true,
+        "Id": "a8cf00b771ff4ddeafdd4a77b4820f28",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2993.7503998620186,
+        "Y": -713.660269874892
+      },
+      {
+        "Name": "Color Palette",
+        "ShowGeometry": true,
+        "Id": "ca5b7f30268a44c981498859266ba2ae",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2674.0459414038546,
+        "Y": -238.27378240244127
+      },
+      {
+        "Name": "Python Script",
+        "ShowGeometry": true,
+        "Id": "96423ed9cfce48019d635d5fba9e6b65",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2247.3487351881795,
+        "Y": 14.986474502954593
+      },
+      {
+        "Name": "Code Block",
+        "ShowGeometry": true,
+        "Id": "3b60b5c9b84e4f72bbdd19633279e972",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 1993.0630209024657,
+        "Y": 14.813974502954579
+      },
+      {
+        "Name": "Element.Geometry",
+        "ShowGeometry": true,
+        "Id": "6f1dd58c22174f859c5643358d52a0bc",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2521.6344494738942,
+        "Y": 14.986474502954593
+      },
+      {
+        "Name": "GeometryColor.ByGeometryColor",
+        "ShowGeometry": true,
+        "Id": "7608349f5d4141638b61ce27161da560",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2833.0630209024657,
+        "Y": 71.9864745029546
+      },
+      {
+        "Name": "Color Palette",
+        "ShowGeometry": true,
+        "Id": "605b4e93440d4ea98d9a51c0cf0bbcb2",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 2521.6344494738942,
+        "Y": 162.98647450295459
+      }
+    ],
+    "Annotations": [
+      {
+        "Id": "cbbcce34ea814661931508080bf02b50",
+        "Title": "Room",
+        "DescriptionText": "<Double click here to edit group description>",
+        "IsExpanded": true,
+        "WidthAdjustment": 0.0,
+        "HeightAdjustment": 0.0,
+        "Nodes": [
+          "54a8fa0aa53e4c9d9f4de8698e25cc41",
+          "e804271936b34ab08e8f3d000088eb58",
+          "4fc0aa1befea4a1c814a093e1fb1bab9",
+          "a8cf00b771ff4ddeafdd4a77b4820f28",
+          "6891a7554038441a9089a2e353f483f6"
+        ],
+        "HasNestedGroups": false,
+        "Left": 1979.1789712905902,
+        "Top": -844.660269874892,
+        "Width": 1344.0,
+        "Height": 354.71428571428561,
+        "FontSize": 36.0,
+        "InitialTop": -770.660269874892,
+        "InitialHeight": 292.99999999999989,
+        "TextblockHeight": 64.0,
+        "Background": "#FFC1D676"
+      },
+      {
+        "Id": "5c1f313e91b143368a209fffc3b725e0",
+        "Title": "background",
+        "DescriptionText": "",
+        "IsExpanded": true,
+        "WidthAdjustment": 0.0,
+        "HeightAdjustment": 0.0,
+        "Nodes": [
+          "482e7ab0cce84a0087f1165677117ff4",
+          "bf4e1730c8584f798c1f3680e0ee12db",
+          "9e5d4454c94f45d6af2ba35fb5a3a691",
+          "4c3917be9e59400198f64a698c510f5a",
+          "ca5b7f30268a44c981498859266ba2ae"
+        ],
+        "HasNestedGroups": false,
+        "Left": 1970.9030842609986,
+        "Top": -460.27378240244127,
+        "Width": 1343.9999999999977,
+        "Height": 354.71428571428572,
+        "FontSize": 36.0,
+        "InitialTop": -386.27378240244127,
+        "InitialHeight": 293.0,
+        "TextblockHeight": 64.0,
+        "Background": "#FFC1D676"
+      },
+      {
+        "Id": "316f1617abe14f82908cd2532a95a730",
+        "Title": "<Double click here to edit group title>",
+        "DescriptionText": "<Double click here to edit group description>",
+        "IsExpanded": true,
+        "WidthAdjustment": 0.0,
+        "HeightAdjustment": 0.0,
+        "Nodes": [
+          "96423ed9cfce48019d635d5fba9e6b65",
+          "3b60b5c9b84e4f72bbdd19633279e972",
+          "6f1dd58c22174f859c5643358d52a0bc",
+          "7608349f5d4141638b61ce27161da560",
+          "605b4e93440d4ea98d9a51c0cf0bbcb2"
+        ],
+        "HasNestedGroups": false,
+        "Left": 1983.0630209024657,
+        "Top": -59.186025497045421,
+        "Width": 1179.4285714285716,
+        "Height": 354.88678571428574,
+        "FontSize": 36.0,
+        "InitialTop": 14.813974502954579,
+        "InitialHeight": 293.1725,
+        "TextblockHeight": 64.0,
+        "Background": "#FFC1D676"
+      }
+    ],
+    "X": -701.065521887057,
+    "Y": 474.00991481133968,
+    "Zoom": 0.52457116635915324
+  }
+}

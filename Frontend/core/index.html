@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>s
+  <title>DiffIFC</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Fixed Sidebar Panel -->
+  <div id="sidebar-panel">
+    <h2>Controls</h2>
+
+    <!-- Buttons -->
+    <div class="sidebar-buttons">
+      <!-- <button id="manual-refresh-btn" title="Manually refresh highlights">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6a6 6 0 01-6 6v2c4.42 0 8-3.58 8-8s-3.58-8-8-8zm-6 6a6 6 0 016-6V2c-4.42 0-8 3.58-8 8s3.58 8 8 8v-2a6 6 0 01-6-6z" fill="#33363F"/>
+        </svg>
+      </button> -->
+      <button id="add-viewer-btn" title="Add new viewer">+</button>
+      <button id="remove-viewer-btn" title="Remove last viewer">−</button>
+      <button id="sync-cam-btn" title="Toggle camera synchronization">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M20.7703 12C20.7703 11.6412 20.5762 11.4056 20.188 10.9343C18.768 9.21014 15.6357 6 12 6C8.36428 6 5.23207 9.21014 3.81198 10.9343C3.42382 11.4056 3.22974 11.6412 3.22974 12C3.22974 12.3588 3.42382 12.5944 3.81198 13.0657C5.23207 14.7899 8.36428 18 12 18C15.6357 18 18.768 14.7899 20.188 13.0657C20.5762 12.5944 20.7703 12.3588 20.7703 12ZM12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3432 9 9.00002 10.3431 9.00002 12C9.00002 13.6569 10.3432 15 12 15Z"
+            fill="#33363F" />
+        </svg>
+      </button>
+      </button>
+      <!-- New Bulk Upload icon-only button (Jiabin Wu) -->
+       <button id="bulk-upload-btn" title="Bulk Upload IFCs">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M5 20h14v-2H5v2zm7-18L5.33 9h3.84v4h4.66V9h3.84L12 2z" fill="#33363F"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Global Transparency Control (0–100%) -->
+    <div class="transparency-slider">
+      <label for="global-opacity-slider"><strong>Transparency</strong></label>
+      <div style="display: flex; align-items: center; gap: 20px;">
+        <span>0%</span>
+        <input type="range" id="global-opacity-slider" min="0" max="100" value="100" />
+        <span>100%</span>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div id="global-categories">
+      <!-- Global category checkboxes will be added here by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Viewer Area -->
+  <h1>Design Revision Spotter</h1>
+  <div id="viewer-wrapper">
+    <div id="viewerContainer1" class="viewer-container"></div>
+  </div>
+
+  <!-- JavaScript -->
+  <script type="module" src="ThatOpenCompanyLoader.js"></script>
+</body>
+</html>

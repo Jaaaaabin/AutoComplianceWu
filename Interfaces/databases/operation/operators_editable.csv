@@ -1,0 +1,134 @@
+Building Component Category,Change Operation Type,Scope of Change,Description
+WALL,CREATE,Building,None
+WALL,CREATE,BuildingStorey,None
+WALL,CREATE,Space,CREATE a WALL in relation to the specific Space
+WALL,CREATE,Element,None
+WALL,CREATE,Element Family Type,None
+WALL,CREATE,Element Property,None
+WALL,MODIFY,Building,None
+WALL,MODIFY,BuildingStorey,None
+WALL,MODIFY,Space,MODIFY a WALL in relation to the specified Space
+WALL,MODIFY,Element,None
+WALL,MODIFY,Element Family Type,None
+WALL,MODIFY,Element Property,None
+WALL,SWAP,Building,None
+WALL,SWAP,BuildingStorey,None
+WALL,SWAP,Space,None
+WALL,SWAP,Element,None
+WALL,SWAP,Element Family Type,SWAP a WALL to another WALL of a different Element Family Type
+WALL,SWAP,Element Property,SWAP a WALL to another WALL with different Element Properties
+WALL,DELETE,Element,DELETE a Element (WALL)
+DOOR,CREATE,Building,None
+DOOR,CREATE,BuildingStorey,None
+DOOR,CREATE,Space,CREATE a DOOR in relation to the specified Space
+DOOR,CREATE,Element,CREATE a DOOR in relation to the specified Element (WALL)
+DOOR,CREATE,Element Family Type,None
+DOOR,CREATE,Element Property,None
+DOOR,MODIFY,Building,None
+DOOR,MODIFY,BuildingStorey,None
+DOOR,MODIFY,Space,MODIFY a DOOR in relation to the specified Space
+DOOR,MODIFY,Element,MODIFY a DOOR in relation to the specified Element (WALL)
+DOOR,MODIFY,Element Family Type,None
+DOOR,MODIFY,Element Property,None
+DOOR,SWAP,Building,None
+DOOR,SWAP,BuildingStorey,None
+DOOR,SWAP,Space,None
+DOOR,SWAP,Element,None
+DOOR,SWAP,Element Family Type,SWAP a DOOR to another DOOR of a different Element Family Type
+DOOR,SWAP,Element Property,SWAP a DOOR to another DOOR with different Element Properties
+DOOR,DELETE,Element,DELETE a Element (DOOR)
+WINDOW,CREATE,Building,None
+WINDOW,CREATE,BuildingStorey,None
+WINDOW,CREATE,Space,CREATE a WINDOW in relation to the specified Space
+WINDOW,CREATE,Element,CREATE a WINDOW in relation to the specified Element (WALL)
+WINDOW,CREATE,Element Family Type,None
+WINDOW,CREATE,Element Property,None
+WINDOW,MODIFY,Building,None
+WINDOW,MODIFY,BuildingStorey,None
+WINDOW,MODIFY,Space,MODIFY a WINDOW in relation to the specified Space
+WINDOW,MODIFY,Element,MODIFY a WINDOW in relation to the specified Element (WALL)
+WINDOW,MODIFY,Element Family Type,None
+WINDOW,MODIFY,Element Property,None
+WINDOW,SWAP,Building,None
+WINDOW,SWAP,BuildingStorey,None
+WINDOW,SWAP,Space,None
+WINDOW,SWAP,Element,None
+WINDOW,SWAP,Element Family Type,SWAP a WINDOW to another WINDOW of a different Element Family Type
+WINDOW,SWAP,Element Property,SWAP a WINDOW to another WINDOW with different Element Properties
+WINDOW,DELETE,Element,DELETE a Element (WINDOW)
+STAIR,CREATE,Building,None
+STAIR,CREATE,BuildingStorey,CREATE a STAIR in relation to the specified BuildingStorey
+STAIR,CREATE,Space,CREATE a STAIR in relation to the specified Space
+STAIR,CREATE,Element,None
+STAIR,CREATE,Element Family Type,None
+STAIR,CREATE,Element Property,None
+STAIR,MODIFY,Building,None
+STAIR,MODIFY,BuildingStorey,MODIFY a STAIR in relation to the specified BuildingStorey
+STAIR,MODIFY,Space,MODIFY a STAIR in relation to the specified Space
+STAIR,MODIFY,Element,None
+STAIR,MODIFY,Element Family Type,None
+STAIR,MODIFY,Element Property,None
+STAIR,SWAP,Building,None
+STAIR,SWAP,BuildingStorey,None
+STAIR,SWAP,Space,None
+STAIR,SWAP,Element,None
+STAIR,SWAP,Element Family Type,SWAP a STAIR to another STAIR of a different Element Family Type
+STAIR,SWAP,Element Property,SWAP a STAIR to another STAIR with different Element Properties
+STAIR,DELETE,Element,DELETE a Element (STAIR)
+COLUMN,CREATE,Building,None
+COLUMN,CREATE,BuildingStorey,None
+COLUMN,CREATE,Space,CREATE a COLUMN in relation to the specified Space
+COLUMN,CREATE,Element,None
+COLUMN,CREATE,Element Family Type,None
+COLUMN,CREATE,Element Property,None
+COLUMN,MODIFY,Building,None
+COLUMN,MODIFY,BuildingStorey,None
+COLUMN,MODIFY,Space,MODIFY a COLUMN in relation to the specified Space
+COLUMN,MODIFY,Element,None
+COLUMN,MODIFY,Element Family Type,None
+COLUMN,MODIFY,Element Property,None
+COLUMN,SWAP,Building,None
+COLUMN,SWAP,BuildingStorey,None
+COLUMN,SWAP,Space,None
+COLUMN,SWAP,Element,None
+COLUMN,SWAP,Element Family Type,SWAP a COLUMN to another COLUMN of a different Element Family Type
+COLUMN,SWAP,Element Property,SWAP a COLUMN to another COLUMN with different Element Properties
+COLUMN,DELETE,Element,DELETE a Element (COLUMN)
+SLAB,CREATE,Building,None
+SLAB,CREATE,BuildingStorey,CREATE a SLAB in relation to the specified BuildingStorey
+SLAB,CREATE,Space,CREATE a SLAB in relation to the specified Space
+SLAB,CREATE,Element,None
+SLAB,CREATE,Element Family Type,None
+SLAB,CREATE,Element Property,None
+SLAB,MODIFY,Building,None
+SLAB,MODIFY,BuildingStorey,MODIFY a SLAB in relation to the specified BuildingStorey
+SLAB,MODIFY,Space,MODIFY a SLAB in relation to the specified Space
+SLAB,MODIFY,Element,None
+SLAB,MODIFY,Element Family Type,None
+SLAB,MODIFY,Element Property,None
+SLAB,SWAP,Building,None
+SLAB,SWAP,BuildingStorey,None
+SLAB,SWAP,Space,None
+SLAB,SWAP,Element,None
+SLAB,SWAP,Element Family Type,SWAP a SLAB to another SLAB of a different Element Family Type
+SLAB,SWAP,Element Property,SWAP a SLAB to another SLAB with different Element Properties
+SLAB,DELETE,Element,DELETE a Element (SLAB)
+ROOF,CREATE,Building,None
+ROOF,CREATE,BuildingStorey,CREATE a ROOF in relation to the specified BuildingStorey
+ROOF,CREATE,Space,CREATE a ROOF in relation to the specified Space
+ROOF,CREATE,Element,None
+ROOF,CREATE,Element Family Type,None
+ROOF,CREATE,Element Property,None
+ROOF,MODIFY,Building,None
+ROOF,MODIFY,BuildingStorey,MODIFY a ROOF in relation to the specified BuildingStorey
+ROOF,MODIFY,Space,MODIFY a ROOF in relation to the specified Space
+ROOF,MODIFY,Element,None
+ROOF,MODIFY,Element Family Type,None
+ROOF,MODIFY,Element Property,None
+ROOF,SWAP,Building,None
+ROOF,SWAP,BuildingStorey,None
+ROOF,SWAP,Space,None
+ROOF,SWAP,Element,None
+ROOF,SWAP,Element Family Type,SWAP a ROOF to another ROOF of a different Element Family Type
+ROOF,SWAP,Element Property,SWAP a ROOF to another ROOF with different Element Properties
+ROOF,DELETE,Element,DELETE a Element (ROOF)

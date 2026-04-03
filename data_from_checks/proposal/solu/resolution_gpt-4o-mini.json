@@ -1,0 +1,139 @@
+{
+    "1006_2_1": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "CREATE",
+                "component_category": "DOOR",
+                "rationale": "Adding another door to the interior space will improve accessibility and flow within the area.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "WALL",
+                "rationale": "Adjusting the wall positions within the space will help to optimize the layout and reduce the occupant load by creating smaller, more defined areas.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "Two exits or exit access doorways from any space shall be provided where the design occupant load or the common path of egress travel distance exceeds the values required."
+    },
+    "1007_1_1": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "MODIFY",
+                "component_category": "DOOR",
+                "rationale": "Relocating the door to the opposite side of the wall improves accessibility and flow within the space.",
+                "spatial_hierarchy": "Element"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "DOOR",
+                "rationale": "Adjusting the position of exit doors within the interior spaces will ensure they are more evenly distributed, improving accessibility and safety during emergencies.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "CREATE",
+                "component_category": "DOOR",
+                "rationale": "Adding another door to the interior space will improve accessibility and flow within the area.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "Two required exits shall be placed a distance apart equal to not less than one-half of the diagonal dimension of the building or area served."
+    },
+    "1009_1": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "CREATE",
+                "component_category": "DOOR",
+                "rationale": "Adding another door will enhance exit access from the interior space, improving safety and egress efficiency.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "Accessible spaces shall be provided with not less than one accessible means of egress."
+    },
+    "1017_2": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "CREATE",
+                "component_category": "DOOR",
+                "rationale": "Adding another door will enhance accessibility within the interior space, allowing for better flow and movement.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "DOOR",
+                "rationale": "Adjusting the placement of doors within the interior space can improve accessibility and flow between rooms.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "CREATE",
+                "component_category": "STAIR",
+                "rationale": "Adding another stair will reduce the vertical travel distance for occupants on the entire floor, improving accessibility and convenience.",
+                "spatial_hierarchy": "BuildingStorey"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "STAIR",
+                "rationale": "Relocating the stair within the entire floor layout will enhance circulation and accessibility for all spaces on that storey.",
+                "spatial_hierarchy": "BuildingStorey"
+            }
+        ],
+        "regulation": "Exit access travel distance shall not exceed the specified values."
+    },
+    "1020_2": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "SWAP",
+                "component_category": "WALL",
+                "rationale": "Changing the wall type to a wider passage type will facilitate better movement and accessibility in the area.",
+                "spatial_hierarchy": "ElementFamilyType"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "WALL",
+                "rationale": "Adjusting the wall positions within specific spaces will ensure that there is enough clear width for accessibility and functionality.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "The minimum corridor width shall be not less than the specified value."
+    },
+    "1104_3": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "CREATE",
+                "component_category": "RAMP",
+                "rationale": "Creating a ramp within the space will provide an accessible route, ensuring compliance with accessibility standards and facilitating movement for individuals with mobility challenges.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "SLAB",
+                "rationale": "Adjusting the elevation of the slab in the interior space will ensure it aligns with the levels of adjacent spaces, promoting accessibility and uniformity throughout the building.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "Where a building or portion of a building is required to be accessible, at least one accessible route shall be provided to each portion of the building accessible building entrances connecting accessible pedestrian walkways and to the public way."
+    },
+    "1204_2": {
+        "ppt_transformation_base": [
+            {
+                "change_operation": "SWAP",
+                "component_category": "WINDOW",
+                "rationale": "Changing the window type to a wider variant will allow for larger openings, enhancing natural light and views.",
+                "spatial_hierarchy": "ElementFamilyType"
+            },
+            {
+                "change_operation": "CREATE",
+                "component_category": "WINDOW",
+                "rationale": "Adding a window to the interior space will increase the total glazed area, enhancing natural light and improving the overall ambiance.",
+                "spatial_hierarchy": "Space"
+            },
+            {
+                "change_operation": "MODIFY",
+                "component_category": "WALL",
+                "rationale": "Adjusting the wall positions within the interior space will effectively reduce the room area, optimizing the layout for better functionality.",
+                "spatial_hierarchy": "Space"
+            }
+        ],
+        "regulation": "The minimum net glazed area shall be not less than 8 percent of the floor area of the room served."
+    }
+}

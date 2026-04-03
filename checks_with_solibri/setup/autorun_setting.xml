@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<batch name="Solibri_Autorun" default="root">
+<!-- This is the starting task -->
+<target name="root">
+setup\autorun_setting.xml
+<!-- Open Federated model.smc -->
+<openmodel file="H:/dev/CCDesignSupport/checks_with_solibri/models/model.ifc" />
+<!-- <openmodel file="H:/dev/CCDesignSupport/checks_with_solibri/model.smc" /> -->
+
+<!--- Add Ito -->
+<openito file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Ito/Building Element Quantities.ito" /> 
+<openito file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Ito/Space Groups.ito" /> 
+<openito file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Ito/Spaces.ito" /> 
+
+<!--- Add classifications -->
+<openclassification file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Classification/Building Elements - General.classification"/>
+<openclassification file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Classification/Exits.classification"/>
+<openclassification file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Classification/Vertical Access.classification"/>
+<openclassification file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Classification/Space Grouping.classification"/>
+<openclassification file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Classification/Space Usage.classification"/>
+
+<!--- Specify ruleset -->
+<openruleset file="H:/dev/CCDesignSupport/checks_with_solibri/setup/solibri_setup/Rulesets/EarlyIBCSpatial.cset"/>
+
+<!--- Check model -->
+<check/>
+
+<!--- Add issue slides with a description and a snapshot zoomed to the relevant component -->
+<!-- <autocomment zoom="TRUE" maxsnapshotsincategory="100"/> --> 
+<autocomment zoom="TRUE" />
+
+<!--- Create a presentation from the slides created.-->
+<createpresentation />
+
+<!--- Create a BCF Issue report from the Presentation view.-->
+<bcfreport file="H:/dev/CCDesignSupport/checks_with_solibri/res/bcfzip/model_check_res.bcfzip" version="2" />  
+
+<!-- Save Federated model with issues -->
+<savemodel file="H:/dev/CCDesignSupport/checks_with_solibri/res/smc/model_check_res.smc" />
+
+<exit />
+</target>
+</batch>
